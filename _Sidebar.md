@@ -1,7 +1,3 @@
-### [Home](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers)
+### [Home](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 
-### [Clean Architecture Layers(Design constructs)](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers)
-* [Domain](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#Domain)
-* [Application](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#Application)
-* [Infrastructure](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#Infrastructure)
-* [WebUI](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Clean-Architecture-Layers#WebUI)
+
