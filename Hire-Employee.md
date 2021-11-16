@@ -10,7 +10,9 @@ Here is example of a project that hire's employee with certain process
 Below is the demonstration of this workflow project
 
 > Add Job
-https://user-images.githubusercontent.com/92164758/141990925-419d61ac-4bcb-4b76-bf0f-61c2a50e0a93.mp4
+
+[![ProjectApproval](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](https://user-images.githubusercontent.com/92164758/141990925-419d61ac-4bcb-4b76-bf0f-61c2a50e0a93.mp4)
+
 
 > Add Candidate
 
