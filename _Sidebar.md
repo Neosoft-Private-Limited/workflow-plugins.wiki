@@ -1,11 +1,11 @@
 ### [Home](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 
 
-### [Workflows]()
+### [Workflows](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Customer-Account)
 * [Customer Account](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Customer-Account)
-* [Hire Employee]()
-* [Invoice Customer]()
-* [New Project Approval]()
-* [Order Filling]()
-* [Ticket Processing]()
+* [Hire Employee](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Hire-Employee)
+* [Invoice Customer](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Invoice-Customer)
+* [New Project Approval](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/New-Project-Approval)
+* [Order Filling](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Order-Filling)
+* [Ticket Processing](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Ticket-Processing)
 
