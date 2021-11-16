@@ -3,8 +3,8 @@ Short-running Workflows can be useful to implement a business rules engine, whil
 
 ![CustomerAccount Workflow](https://user-images.githubusercontent.com/92291258/141996306-53aa6170-55e7-42f1-b246-7941154c0511.png)
 
-###Workflow Demo-1
+### Workflow Demo-1
 [![ProjectApproval](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](https://user-images.githubusercontent.com/92291258/141992474-5848be99-9064-4c4a-8acc-d0eb65602366.mp4)
 
-###Workflow Demo-2
+### Workflow Demo-2
 [![ProjectApproval](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](https://user-images.githubusercontent.com/92291258/141992485-33f2cf2a-8f21-4446-afe3-98f713eb445d.mp4)
