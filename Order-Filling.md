@@ -1,2 +1,2 @@
 ### Description
-Short-running Workflows can be useful to implement a business rules engine, while long-running workflows greatly simplify the implementation of complex processes that involve coordinating between multiple agents (users & machines).
+![OrderFilling-Workflow](https://user-images.githubusercontent.com/42858836/141991540-88e6abaa-4889-42b6-8d14-fe006cc85065.png)
