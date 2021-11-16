@@ -4,4 +4,4 @@
 ### Workflow Demo-1
 In this demo, we will check if the customer has enough balance to purchase any product if enough balance is not available then an email will be triggered to the user. 
 
-https://user-images.githubusercontent.com/42858836/141990537-9b677aec-57ee-429e-8c19-964c53fd5cb4.mp4
+[![ProjectApproval](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](https://user-images.githubusercontent.com/42858836/141990537-9b677aec-57ee-429e-8c19-964c53fd5cb4.mp4)
