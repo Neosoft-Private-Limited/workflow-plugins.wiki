@@ -1,7 +1,7 @@
 ### [Home](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 
 
-### [Workflows](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Customer-Account)
+### [Workflows](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 * [Customer Account](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Customer-Account)
 * [Hire Employee](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Hire-Employee)
 * [Invoice Customer](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Invoice-Customer)
