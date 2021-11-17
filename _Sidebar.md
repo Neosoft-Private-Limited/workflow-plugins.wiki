@@ -3,6 +3,7 @@
 
 ### [Workflows](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 * [Customer Account](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Customer-Account)
+* [Expense Claim](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Expense-Claim)
 * [Hire Employee](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Hire-Employee)
 * [Invoice Customer](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Invoice-Customer)
 * [New Project Approval](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/New-Project-Approval)
