@@ -1,5 +1,13 @@
 ### Description
-Short-running Workflows can be useful to implement a business rules engine, while long-running workflows greatly simplify the implementation of complex processes that involve coordinating between multiple agents (users & machines).
+IT Projects are discreet efforts to solve a business problem within a specific timeline. Without an  organized, formal method for intake, requests for IT projects can quickly become wasteful and overwhelming.
+
+IT departments use workflow management to provide a framework and process for submitting, reviewing, approving, assigning and tracking IT project requests. On the right is a simplified process flow for an IT project request.
+
+In the rudimentary example on the right, an IT project request is assigned to a first approver (their manager) and if not approved, it’s returned to the submitter with a notification. If it is approved by their manager, it proceeds to IT. If accepted, the process ends. If rejected it’s returned to the submitter.
+
+### Workflow Diagram
+
+![ProjectApproval](https://user-images.githubusercontent.com/80381121/142132439-c52c10f2-41cf-4688-8692-263b2537a0be.png)
 
 ### Video
 
