@@ -5,7 +5,7 @@ IT departments use workflow management to provide a framework and process for su
 
 In the rudimentary example on the right, an IT project request is assigned to a first approver (their manager) and if not approved, it’s returned to the submitter with a notification. If it is approved by their manager, it proceeds to IT. If accepted, the process ends. If rejected it’s returned to the submitter.
 
-<img align="right" width="300" height="500" src="https://user-images.githubusercontent.com/80381121/142132439-c52c10f2-41cf-4688-8692-263b2537a0be.png" />
+<img align="right" width="350" height="550" src="https://user-images.githubusercontent.com/80381121/142132439-c52c10f2-41cf-4688-8692-263b2537a0be.png" />
 
 ### Workflow Diagram
 ![ProjectApproval](https://user-images.githubusercontent.com/80381121/142132439-c52c10f2-41cf-4688-8692-263b2537a0be.png)
