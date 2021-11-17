@@ -7,8 +7,33 @@ In the rudimentary example on the right, an IT project request is assigned to a 
 
 <img align="right" width="330" height="600" src="https://user-images.githubusercontent.com/80381121/142132439-c52c10f2-41cf-4688-8692-263b2537a0be.png" />
 
-### Workflow Diagram
-![ProjectApproval](https://user-images.githubusercontent.com/80381121/142132439-c52c10f2-41cf-4688-8692-263b2537a0be.png)
+### Workflow Explanation
+
+* If project gets approved by Department Manager then it proceeds to IT Manager and submitter will get a notification. 
+* Submitter also gets notification if project is rejected by Managers.
+ 
+We have included three project technologies like .NET, Java and PHP. The department and IT manager's list for the given technologies are as below, 
+#### .NET Department
+* DeptManagerName = Neha Haridas
+* DeptManagerEmail = neha.haridas@neosoftmail.com
+* ITManagerName = Vaibhav Kulkarni
+* ITManagerEmail = vaibhav.kulkarni@neosoftmail.com
+
+
+#### Java Department
+* DeptManagerName = Sumit Singh
+* DeptManagerEmail = sumit.singh@neosoftmail.com
+* ITManagerName = Santosh Shinde
+* ITManagerEmail = santosh.shinde@neosoftmail.com
+
+#### PHP Department
+* DeptManagerName = Tushar
+* DeptManagerEmail = tushar@neosoftmail.com
+* ITManagerName = Sagar
+* ITManagerEmail = Sagar@neosoftmail.com
+
+
+
 
 ### Video
 
