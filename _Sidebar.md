@@ -1,5 +1,5 @@
 ### [Home](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
-* [Email Activity and SMTP Server](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Customer-Account)
+* [Email Activity and SMTP Server](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Email-Activity)
 
 ### [Workflows](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 * [Customer Account](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Customer-Account)
