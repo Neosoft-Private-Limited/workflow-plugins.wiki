@@ -13,3 +13,12 @@ We need to install some packages from NuGet Package Manager to use ELSA workflow
 * Elsa.Persistence.EntityFramework.SqlServer
 * Elsa.Activities.Email : This package provides the **SendEmail** Email activities
 
+We need to also specify the _BaseUrl_ on which ELSA workflow will be running.
+```bash
+"Elsa": {
+    "Server": {
+      "BaseUrl": "https://localhost:5001"
+    },
+}
+```
+
