@@ -70,6 +70,19 @@ Now, create a Razor Page named **_Host**. Add the following content to **_Host.c
 
 **NOTE** : The application will always serve the _Host.cshtml page.
 
+Add following line of code in Configure method of Startup.cs file.
+
+```bash
+app.UseEndpoints(endpoints =>
+            {
+                // Elsa API Endpoints are implemented as regular ASP.NET Core API controllers.
+                endpoints.MapControllers();
+
+                // For Dashboard.
+                endpoints.MapFallbackToPage("/_Host");
+            });
+```
+
 
 We need to also specify the _BaseUrl_ on which ELSA workflow will be running.
 ```bash
