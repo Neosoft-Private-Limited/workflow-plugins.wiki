@@ -7,7 +7,18 @@ We need to add **AddEmailActivities** in _Startup.cs_ file as shown below,
 
 ```bash
 services
-                .AddElsa(elsa => elsa
-                    .AddEmailActivities(elsaSection.GetSection("Smtp").Bind)
-                );
+  .AddElsa(elsa => elsa
+  .AddEmailActivities(elsaSection.GetSection("Smtp").Bind)
+  );
+```
+
+We need to provide Smtp _Host_ and _Port_ in _appsetting.json_ file as shown below,
+
+```bash
+"Elsa": {
+    "Smtp": {
+      "Host": "localhost",
+      "Port": "2525"
+    },
+}
 ```
