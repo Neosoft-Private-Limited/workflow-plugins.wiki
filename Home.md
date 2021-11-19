@@ -21,4 +21,3 @@ We need to also specify the _BaseUrl_ on which ELSA workflow will be running.
     },
 }
 ```
-
