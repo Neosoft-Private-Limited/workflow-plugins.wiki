@@ -22,3 +22,9 @@ We need to provide Smtp _Host_ and _Port_ in _appsetting.json_ file as shown bel
     },
 }
 ```
+
+Run below command in Command Prompt to get the smtp docker email image at _localhost:3000_ webpage,
+
+```bash
+docker run --rm -it -p 3000:80 -p 2525:25 rnwood/smtp4dev
+```
