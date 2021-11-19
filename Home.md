@@ -11,7 +11,6 @@ We need to install some packages from NuGet Package Manager to use ELSA workflow
 * Elsa.Designer.Components.Web
 * Elsa.Activities.Temporal.Quartz
 * Elsa.Persistence.EntityFramework.SqlServer
-* Elsa.Activities.Email : This package provides the **SendEmail** Email activities
 
 
 We need to modify _Startup.cs_ file as shown below,
