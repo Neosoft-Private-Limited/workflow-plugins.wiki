@@ -28,3 +28,7 @@ Run below command in Command Prompt to get the smtp docker email image at _local
 ```bash
 docker run --rm -it -p 3000:80 -p 2525:25 rnwood/smtp4dev
 ```
+
+The Smtp Server will be seen as below,
+
+![SmtpImg](https://user-images.githubusercontent.com/80381121/142638576-d84b334c-97d6-4156-b76e-fed5d0a9ce30.PNG)
