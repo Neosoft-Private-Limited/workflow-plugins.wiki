@@ -24,10 +24,8 @@ public void ConfigureServices(IServiceCollection services)
             // Elsa services.
             services
                 .AddElsa(elsa => elsa
-                    .UseEntityFrameworkPersistence(ef => ef.UseSqlServer(Configuration.GetConnectionString("ElsaDb")))
                     .AddConsoleActivities()
                     .AddHttpActivities(elsaSection.GetSection("Server").Bind)
-                    .AddEmailActivities(elsaSection.GetSection("Smtp").Bind)
                     .AddQuartzTemporalActivities()
                     .AddWorkflowsFrom<Startup>()
                 );
@@ -92,3 +90,6 @@ We need to also specify the _BaseUrl_ on which ELSA workflow will be running.
     },
 }
 ```
+
+Now run the program and open a web browser to the home page.
+<img width="761" alt="ElsaHomePage" src="https://user-images.githubusercontent.com/80381121/142635032-30b0e399-1fd5-43cb-acf4-b5358478f7cc.png">
