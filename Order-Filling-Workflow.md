@@ -8,7 +8,7 @@ Here is an example of a project that demonstrate ordering product with a certain
 ### Workflow Demo-1
 In this demo, we will check if the customer has enough balance to purchase any product if enough balance is not available then an email will be triggered to the user. 
 
-![thumbnail](https://user-images.githubusercontent.com/42858836/143553085-7fee4988-bae3-44a5-b4f8-bb74bbd72ced.png)(https://user-images.githubusercontent.com/42858836/141990537-9b677aec-57ee-429e-8c19-964c53fd5cb4.mp4)
+![[thumbnail](https://user-images.githubusercontent.com/42858836/143553085-7fee4988-bae3-44a5-b4f8-bb74bbd72ced.png)](https://user-images.githubusercontent.com/42858836/141990537-9b677aec-57ee-429e-8c19-964c53fd5cb4.mp4)
 
 ### Workflow Demo-2
 In this demo, we will check products availability and scheduling products, generating Invoices for users. 
