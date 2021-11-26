@@ -16,5 +16,5 @@ Below is a simplified process flow for an Ticket processing.
 ### Workflow demonstration 
 Below is the demonstration of the workflow project.
 
-[![ProjectApproval](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](https://user-images.githubusercontent.com/88362571/142136762-081a8b83-131c-48be-a0f4-aa9b63931a4f.mp4)
+[![ticket-proccessing-thumbnail](https://user-images.githubusercontent.com/88362571/143559525-254b32ce-ece6-4376-844f-96e7695fce6c.png)](https://user-images.githubusercontent.com/88362571/142136762-081a8b83-131c-48be-a0f4-aa9b63931a4f.mp4)
 
