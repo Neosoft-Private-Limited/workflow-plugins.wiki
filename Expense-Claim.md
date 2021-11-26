@@ -4,7 +4,7 @@ Employees need to submit expense forms for their managers to approve, but if the
 The manager may choose to only reject some items on the claim, in which case the process includes an additional task to list the rejected items, so that the person who pays the expense claim can recalculate the total.
 
 ### Workflow Diagram
-![ExpenseClaim](https://user-images.githubusercontent.com/80381121/142132519-cd1aa342-2ea2-42f2-96f5-e4d84d1f69e8.png)
+![ExpenseClaimWorkflow](https://user-images.githubusercontent.com/80381121/143546975-bbfe5232-3c19-4f16-9444-735eeea1829f.png)
 
 ### Video
 
