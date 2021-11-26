@@ -13,4 +13,4 @@ In this demo, we will check if the customer has enough balance to purchase any p
 ### Workflow Demo-2
 In this demo, we will check products availability and scheduling products, generating Invoices for users. 
 
-[![ProjectApproval](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](https://user-images.githubusercontent.com/42858836/141990564-cb43a045-d73a-476a-a194-6f3257020504.mp4)
+[![thumbnail](https://user-images.githubusercontent.com/42858836/143553085-7fee4988-bae3-44a5-b4f8-bb74bbd72ced.png)](https://user-images.githubusercontent.com/42858836/141990564-cb43a045-d73a-476a-a194-6f3257020504.mp4)
