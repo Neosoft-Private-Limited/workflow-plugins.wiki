@@ -10,8 +10,8 @@ The manager may choose to only reject some items on the claim, in which case the
 
 #### Expense Claim Approved
 
-[![ProjectApproval](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](https://user-images.githubusercontent.com/80381121/142627297-0f871ee1-e31d-4dfc-a0e8-8e8580cc7b65.mp4)
+[![ExpenseClaimThumbnail](https://user-images.githubusercontent.com/80381121/143540599-0ad02941-9985-4c77-b8cb-e8bf3f08d216.png)](https://user-images.githubusercontent.com/80381121/142627297-0f871ee1-e31d-4dfc-a0e8-8e8580cc7b65.mp4)
 
 #### Expense Claim Items Rejected
 
-[![ProjectApproval](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](https://user-images.githubusercontent.com/80381121/142627334-9edd501d-4a2e-4791-a14b-268c85f9b0c0.mp4)
+[!![ExpenseClaimThumbnail](https://user-images.githubusercontent.com/80381121/143540599-0ad02941-9985-4c77-b8cb-e8bf3f08d216.png)](https://user-images.githubusercontent.com/80381121/142627334-9edd501d-4a2e-4791-a14b-268c85f9b0c0.mp4)
