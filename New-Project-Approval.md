@@ -39,4 +39,4 @@ We have included three project technologies like .NET, Java and PHP. The departm
 
 #### Project Approved
 
-[![ProjectApproval](https://user-images.githubusercontent.com/80381121/131610890-64e6f273-da39-430c-b2f3-67ccc105d87b.png)](https://user-images.githubusercontent.com/80381121/141987844-9dfa9104-4fa1-4732-a5de-eb72693a868e.mp4)
+[![ProjectApprovalThumbnail](https://user-images.githubusercontent.com/80381121/143540609-464c3936-b359-4f5a-b2ca-5a829068f152.png)](https://user-images.githubusercontent.com/80381121/141987844-9dfa9104-4fa1-4732-a5de-eb72693a868e.mp4)
