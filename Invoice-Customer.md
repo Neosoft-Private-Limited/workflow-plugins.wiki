@@ -5,11 +5,11 @@ Short-running Workflows can be useful to implement a business rules engine, whil
 
 ### Demo 1
 
-![InvoiceThumbnail](https://user-images.githubusercontent.com/87525401/143555414-d1acca53-e083-4025-9ab2-f82c711f5e83.jpg)(
+[![InvoiceThumbnail](https://user-images.githubusercontent.com/87525401/143555414-d1acca53-e083-4025-9ab2-f82c711f5e83.jpg)](
 https://user-images.githubusercontent.com/87525401/142134696-86b93c29-1e04-42dd-a5d2-0a21681979a3.mp4)
 
 ### Demo 2
 
-![InvoiceThumbnail](https://user-images.githubusercontent.com/87525401/143555414-d1acca53-e083-4025-9ab2-f82c711f5e83.jpg)(https://user-images.githubusercontent.com/87525401/142134723-e8ec8f70-bdb3-4b36-b830-349e2b51c621.mp4)
+[![InvoiceThumbnail](https://user-images.githubusercontent.com/87525401/143555414-d1acca53-e083-4025-9ab2-f82c711f5e83.jpg)](https://user-images.githubusercontent.com/87525401/142134723-e8ec8f70-bdb3-4b36-b830-349e2b51c621.mp4)
 
 
