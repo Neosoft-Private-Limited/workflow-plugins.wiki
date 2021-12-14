@@ -102,6 +102,14 @@ Now run the program and open a web browser to the home page.
 
 ### Getting Started With Workflow Concepts
 
-Click on _Workflow Definitions_ on dashboard and then click on _Create Workflow_.
+Click on _Workflow Definitions_ on dashboard and then click on _Create Workflow_,
 
+![Start1](https://user-images.githubusercontent.com/80381121/145993625-462e6df0-a833-4fc0-9030-6f2f646661f3.png)
 
+Then on Design page, we have to click on _Start_ button to start a new workflow,
+
+![Start2](https://user-images.githubusercontent.com/80381121/145993637-fe7ca70d-5baa-4aae-aff7-71683ad6e52a.png)
+
+After clicking Start button, it will show the lists of activities, 
+
+![Start3](https://user-images.githubusercontent.com/80381121/145993647-e1185072-f98d-4da6-8a18-0623d1dc1387.png)
