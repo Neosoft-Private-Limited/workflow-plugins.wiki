@@ -23,18 +23,11 @@ For example, if you have a While activity with a _Condition_ value of _true_ (re
 This activity has no additional properties other than the shared set of activity properties.
 
 ### Finish
+Signals the workflow runner that the current composite activity should be stopped.
 
-Breaks the current iteration of a given For, For Each or While activity.
+Since workflows are composite activities, this means that when this activity is used within a workflow, the workflow instance will enter the Finished state. When used in a child composite activity, that activity will stop execution and yield back control to its container. However, it will not stop workflow execution itself.
 
-For example, if you have a While activity with a Condition value of true (representing an infinite loop), you can break out of this loop using the Break activity.
-
-Properties
-This activity has no additional properties other than the shared set of activity properties.
+The activity also removes any blocking activities within the scope of the currently executing composite activity including any child scopes.
 
 ### For
-Breaks the current iteration of a given For, For Each or While activity.
-
-For example, if you have a While activity with a Condition value of true (representing an infinite loop), you can break out of this loop using the Break activity.
-
-Properties
-This activity has no additional properties other than the shared set of activity properties.
+Models a looping construct that is similar to C#'s for statement where the loop executes from a starting number to a final number using a given step value.
