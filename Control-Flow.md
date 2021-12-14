@@ -4,7 +4,7 @@ A **control flow** defines a workflow of tasks to be executed, often a particula
 * [**Break**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Break)
 * [**Finish**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Finish)
 * [**For**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#For)
-* For Each
+* [**For Each**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#For-Each)
 * Fork
 * If
 * If/Else
@@ -37,4 +37,8 @@ The activity also removes any blocking activities within the scope of the curren
 | Outcome Names	| Zero or more outcomes to schedule on the parent composite activity. |
 
 ### For
-Models a looping construct that is similar to C#'s for statement where the loop executes from a starting number to a final number using a given step value.
+Models a looping construct that is similar to C#'s **for** statement where the loop executes from a starting number to a final number using a given step value.
+
+### For Each
+Models a looping construct that is similar to C#'s **foreach** statement where the loop iterates over a collection of objects.
+When providing an expression using **Json** or **JavaScript**, make sure that the expression evaluates to an **array**.
