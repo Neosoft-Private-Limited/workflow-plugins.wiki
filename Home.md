@@ -96,3 +96,9 @@ We need to also specify the _BaseUrl_ on which ELSA workflow will be running.
 Now run the program and open a web browser to the home page.
 
 <img width="761" alt="ElsaHomePage" src="https://user-images.githubusercontent.com/80381121/142635032-30b0e399-1fd5-43cb-acf4-b5358478f7cc.png">
+
+### Getting Started With Workflow Concepts
+
+Click on _Workflow Definitions_ on dashboard and then click on _Create Workflow_.
+
+
