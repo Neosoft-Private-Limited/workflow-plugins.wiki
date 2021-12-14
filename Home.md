@@ -1,4 +1,7 @@
 ### Description
+Work-flow is the modern way to develop applications. It resorts to visual development that abstracts 
+and automates every step of the application development lifecycle, to reduce the complexity and time 
+needed to deliver custom applications.
 
 **ELSA Workflow** is a set of workflows libraries that enable workflow execution in any .NET Standard application. Workflows can be defined using C# code or using JSON. We have used [ELSA 2](https://elsa-workflows.github.io/elsa-core/docs/next/quickstarts/quickstarts-console-hello-world) design workflow for our applications.
 
