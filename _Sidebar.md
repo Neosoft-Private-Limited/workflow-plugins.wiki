@@ -1,7 +1,7 @@
 ### [Home](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 * [ELSA Workflow Dashboard](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 
-### [Activities](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow)
+### [Activities](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Activities)
 * [Control Flow](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow)
 * [Email](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Email)
 * [Primitives](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Primitives)
