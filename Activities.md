@@ -1,0 +1,1 @@
+An **activity** is an atomic building block that represents a single executable step on the workflow. At a bare minimum, an activity implements the **OnExecute** method, which contains the code to execute.
