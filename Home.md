@@ -100,13 +100,13 @@ Now run the program and open a web browser to the home page.
 
 <img width="761" alt="ElsaHomePage" src="https://user-images.githubusercontent.com/80381121/142635032-30b0e399-1fd5-43cb-acf4-b5358478f7cc.png">
 
-### Getting Started With Workflow Concepts
+### Getting Started With Workflow 
 
-Click on _Workflow Definitions_ on dashboard and then click on _Create Workflow_,
+Click on **Workflow Definitions** on dashboard and then click on **Create Workflow**,
 
 ![Start1](https://user-images.githubusercontent.com/80381121/145993625-462e6df0-a833-4fc0-9030-6f2f646661f3.png)
 
-Then on Design page, we have to click on _Start_ button to start a new workflow,
+Then on Design page, we have to click on **Start** button to start a new workflow,
 
 ![Start2](https://user-images.githubusercontent.com/80381121/145993637-fe7ca70d-5baa-4aae-aff7-71683ad6e52a.png)
 
