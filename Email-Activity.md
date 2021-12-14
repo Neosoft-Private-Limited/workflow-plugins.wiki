@@ -13,7 +13,7 @@ services
   );
 ```
 
-We need to provide Smtp _Host_ and _Port_ in _appsetting.json_ file as shown below,
+We need to provide Smtp _Host_ and _Port_ in _appsetting.json_ file as shown below:
 
 ```bash
 "Elsa": {
