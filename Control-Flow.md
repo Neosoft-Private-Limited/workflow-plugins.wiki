@@ -1,7 +1,7 @@
 ### Description
 
 A **control flow** defines a workflow of tasks to be executed, often a particular order. Examples of control flow are as;
-* [Break](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Break)
+* [**Break**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Break)
 * [Finish](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Finish)
 * [For](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#For)
 * For Each
