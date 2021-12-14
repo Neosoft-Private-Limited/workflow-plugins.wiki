@@ -1,7 +1,7 @@
 ### [Home](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 * [ELSA Workflow Dashboard](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 
-### [Activities]
+### [Activities]()
 * [Control Flow]
 * [Email]
 
