@@ -2,8 +2,13 @@
 * [ELSA Workflow Dashboard](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 
 ### [Activities]()
-* [Control Flow]
-* [Email]
+* [Control Flow]()
+* [Email]()
+* [Primitives]()
+* [HTTP]()
+* [Timers]()
+* [Workflow Concepts]()
+
 
 ### [Email Activity and SMTP Server](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Email-Activity)
 
