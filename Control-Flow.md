@@ -5,7 +5,7 @@ A **control flow** defines a workflow of tasks to be executed, often a particula
 * [**Finish**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Finish)
 * [**For**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#For)
 * [**For Each**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#For-Each)
-* Fork
+* [**Fork**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Fork)
 * If
 * If/Else
 * Join
@@ -42,3 +42,11 @@ Models a looping construct that is similar to C#'s **for** statement where the l
 ### For Each
 Models a looping construct that is similar to C#'s **foreach** statement where the loop iterates over a collection of objects.
 When providing an expression using **Json** or **JavaScript**, make sure that the expression evaluates to an **array**.
+
+### Fork
+
+The **Fork activity** simply forks workflow execution into multiple branches. When you add this activity, you specify a list of one or more branch names. These branch names will be scheduled as activity **outcomes**.
+
+For example, if you add a Fork activity with branches _Do Some Request_ and _Timeout_, the Fork activity will show these branches as outcomes.
+
+When the Fork activity executes, **both** branches will execute. 
