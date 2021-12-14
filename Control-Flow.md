@@ -29,5 +29,12 @@ Since workflows are composite activities, this means that when this activity is 
 
 The activity also removes any blocking activities within the scope of the currently executing composite activity including any child scopes.
 
+**Properties**
+
+| Property | Description |
+| --- | ---|
+| Activity Output | The object to return as output from the currently executing composite activity to the parent composite activity. |
+| Outcome Names	| Zero or more outcomes to schedule on the parent composite activity. |
+
 ### For
 Models a looping construct that is similar to C#'s for statement where the loop executes from a starting number to a final number using a given step value.
