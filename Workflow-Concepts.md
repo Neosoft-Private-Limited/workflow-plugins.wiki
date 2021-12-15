@@ -1,4 +1,5 @@
 * [**Workflow Variables**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Workflow-Concepts#Workflow-Variables)
+* [**Send Signal**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Workflow-Concepts#Send-Signal)
 * [**Signal Received**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Workflow-Concepts#Signal-Received)
 * [**Correlate**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Workflow-Concepts#Correlate)
 
@@ -36,6 +37,19 @@ Use the following syntax to access a workflow variable:
 {{ Variables.NameOfVariable }}
 ```
 For example, given a workflow variable called **FirstName** with a value of "**Alice**", the expressionHello _{{ Variables.FirstName }}_ will result in **Hello Alice**.
+
+### Send Signal
+
+Elsa comes with simple yet powerful signaling capabilities that allow you to send simple signals from and to workflows as well as from your application code.
+
+You can thing of a signal as an event and consists of the following attributes:
+
+* Signal Name
+* Signal Payload
+
+Workflow signals make it easy to publish a signal to multiple workflows or to signal a specific workflows, either via workflow _instance ID_ or _correlation ID_.
+
+**Send Signal activity** sends the specified signal.
 
 ### Signal Received
 
