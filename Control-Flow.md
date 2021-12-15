@@ -44,6 +44,8 @@ The activity also removes any blocking activities within the scope of the curren
 | Done | Always scheduled when the activity completed. |
 | * | Any additional outcomes that are configured in the Outcome Names property |
 
+![CF_Finish](https://user-images.githubusercontent.com/80381121/146195484-b05b711a-4ba6-4e9c-ab69-00c07369491a.png)
+
 ### For
 Models a looping construct that is similar to C#'s **for** statement where the loop executes from a starting number to a final number using a given step value.
 
