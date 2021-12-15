@@ -64,7 +64,7 @@ Models a looping construct that is similar to C#'s **for** statement where the l
 | Iterate | Scheduled for each iteration of the loop. When an iteration ends, the activity will automatically determine if another iteration should be scheduled. |
 | Done | Scheduled when the loop has finished. |
 
-![CF_For](https://user-images.githubusercontent.com/80381121/146194300-29d9022a-fb3c-4ad8-b92c-6ec34de987e0.png)
+
 
 ### For Each
 Models a looping construct that is similar to C#'s **foreach** statement where the loop iterates over a collection of objects.
