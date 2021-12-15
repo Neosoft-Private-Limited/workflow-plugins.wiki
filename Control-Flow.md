@@ -68,6 +68,19 @@ Models a looping construct that is similar to C#'s **for** statement where the l
 Models a looping construct that is similar to C#'s **foreach** statement where the loop iterates over a collection of objects.
 When providing an expression using **Json** or **JavaScript**, make sure that the expression evaluates to an **array**.
 
+#### Properties
+
+| Property | Description |
+| --- | ---|
+| Items | A collection of objects to iterate over. |
+
+#### Outcomes
+
+| Outcome | Description |
+| --- | --- |
+| Iterate | Scheduled for each iteration of the loop. When an iteration ends, the activity will automatically determine if another iteration should be scheduled. |
+| Done | Scheduled when the loop has finished. |
+
 ### Fork
 
 The **Fork activity** simply forks workflow execution into multiple branches. When you add this activity, you specify a list of one or more branch names. These branch names will be scheduled as activity **outcomes**.
