@@ -101,6 +101,10 @@ But if you have a **False outcome**, it's waiting on the Done branch before exec
 
 The **Join activity** merges workflow execution back into a single branch.
 
+The Join activity has a **_Mode_** property that can be one of the following values:
+* Wait All : The Wait All mode will cause the workflow to remain at the Join activity until after ALL inbound branches have executed the Join activity.
+* Wait Any : The Wait Any mode on the other hand will continue as soon as ANY inbound branch executes the Join activity.
+
 ### Parallel For Each
 
 This activity iterates over a collection in parallel.
