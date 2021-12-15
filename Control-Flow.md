@@ -64,6 +64,7 @@ Models a looping construct that is similar to C#'s **for** statement where the l
 | Iterate | Scheduled for each iteration of the loop. When an iteration ends, the activity will automatically determine if another iteration should be scheduled. |
 | Done | Scheduled when the loop has finished. |
 
+![CF_For](https://user-images.githubusercontent.com/80381121/146194969-7d127e37-b562-4cdc-bf07-253e62bab6e1.png)
 
 
 ### For Each
@@ -92,7 +93,7 @@ The **Fork activity** simply forks workflow execution into multiple branches. Wh
 For example, if you add a Fork activity with branches _Do Some Request_ and _Timeout_, the Fork activity will show these branches as outcomes.
 
 When the Fork activity executes, **both** branches will execute. 
-
+![CF_Fork](https://user-images.githubusercontent.com/80381121/146194991-ddc00d46-e134-4228-90fd-5afaa933e0b5.png)
 
 ### If/Else
 
