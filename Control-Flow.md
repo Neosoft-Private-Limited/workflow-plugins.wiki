@@ -21,6 +21,8 @@ For example, if you have a While activity with a _Condition_ value of _true_ (re
 **Properties**
 This activity has no additional properties other than the shared set of activity properties.
 
+![CF_Break](https://user-images.githubusercontent.com/80381121/146193125-90be00d3-97ec-47bb-ae07-397db392aaf4.png)
+
 ### Finish
 Signals the workflow runner that the current composite activity should be stopped.
 
