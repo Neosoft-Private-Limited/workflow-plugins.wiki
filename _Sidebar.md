@@ -11,7 +11,7 @@
 
 ### [Custom Activities](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Custom-Activities)
 
-### [Email Activity and SMTP Server](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Email-Activity)
+### [Email Activity and SMTP Server](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Email-Activity-And-SMTP-Server)
 
 ### [Multi-Node Setup](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Multi-Node-Setup)
 
