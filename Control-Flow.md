@@ -6,12 +6,11 @@ A **control flow** defines a workflow of tasks to be executed, often a particula
 * [**For**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#For)
 * [**For Each**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#For-Each)
 * [**Fork**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Fork)
-* If
-* If/Else
-* Join
-* Parallel For Each
-* Switch
-* While
+* [**If/Else**]((https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#If/Else))
+* [**Join**]((https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Join))
+* [**Parallel For Each**]((https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Parallel-For-Each))
+* [**Switch**]((https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Switch))
+* [**While**]((https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#While))
 
 
 ### Break
@@ -88,3 +87,28 @@ The **Fork activity** simply forks workflow execution into multiple branches. Wh
 For example, if you add a Fork activity with branches _Do Some Request_ and _Timeout_, the Fork activity will show these branches as outcomes.
 
 When the Fork activity executes, **both** branches will execute. 
+
+
+### If/Else
+
+The **If/Else activity** evaluates a **Boolean expression** and continue execution depending on the result.
+
+The If/Else has three branches : **True**, **False** and **Done**.
+If you have a **True outcome**, it executes immediately and then the Done branch is executed.
+But if you have a **False outcome**, it's waiting on the Done branch before execution.
+
+### Join
+
+The **Join activity** merges workflow execution back into a single branch.
+
+### Parallel For Each
+
+This activity iterates over a collection in parallel.
+
+### Switch
+
+The **Switch activity** evaluates multiple conditions and continue executing depending on the results.
+
+### While
+
+The **While activity** executes while a given condition is true.
