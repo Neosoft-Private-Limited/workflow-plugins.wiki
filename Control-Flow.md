@@ -21,7 +21,7 @@ For example, if you have a While activity with a _Condition_ value of _true_ (re
 **Properties**
 This activity has no additional properties other than the shared set of activity properties.
 
-![CF_Break](https://user-images.githubusercontent.com/80381121/146193125-90be00d3-97ec-47bb-ae07-397db392aaf4.png)
+![CF_Break](https://user-images.githubusercontent.com/80381121/146194293-c0a42d2b-5d79-47bb-9390-cd95cefd65ed.png)
 
 ### Finish
 Signals the workflow runner that the current composite activity should be stopped.
@@ -64,6 +64,7 @@ Models a looping construct that is similar to C#'s **for** statement where the l
 | Iterate | Scheduled for each iteration of the loop. When an iteration ends, the activity will automatically determine if another iteration should be scheduled. |
 | Done | Scheduled when the loop has finished. |
 
+![CF_For](https://user-images.githubusercontent.com/80381121/146194300-29d9022a-fb3c-4ad8-b92c-6ec34de987e0.png)
 
 ### For Each
 Models a looping construct that is similar to C#'s **foreach** statement where the loop iterates over a collection of objects.
@@ -82,6 +83,8 @@ When providing an expression using **Json** or **JavaScript**, make sure that th
 | Iterate | Scheduled for each iteration of the loop. When an iteration ends, the activity will automatically determine if another iteration should be scheduled. |
 | Done | Scheduled when the loop has finished. |
 
+![CF_ForEach](https://user-images.githubusercontent.com/80381121/146194312-49143c5a-2817-4af5-82b4-c2ac17131eac.png)
+
 ### Fork
 
 The **Fork activity** simply forks workflow execution into multiple branches. When you add this activity, you specify a list of one or more branch names. These branch names will be scheduled as activity **outcomes**.
@@ -99,6 +102,8 @@ The If/Else has three branches : **True**, **False** and **Done**.
 If you have a **True outcome**, it executes immediately and then the Done branch is executed.
 But if you have a **False outcome**, it's waiting on the Done branch before execution.
 
+![CF_IfElse](https://user-images.githubusercontent.com/80381121/146194322-a286d4c4-ab90-4fa7-a1ea-a9e0c4d1ab2f.png)
+
 ### Join
 
 The **Join activity** merges workflow execution back into a single branch.
@@ -106,6 +111,8 @@ The **Join activity** merges workflow execution back into a single branch.
 The Join activity has a **_Mode_** property that can be one of the following values:
 * **Wait All** : The Wait All mode will cause the workflow to remain at the Join activity until after ALL inbound branches have executed the Join activity.
 * **Wait Any** : The Wait Any mode on the other hand will continue as soon as ANY inbound branch executes the Join activity.
+
+![CF_Join](https://user-images.githubusercontent.com/80381121/146194337-f24a11cb-b37c-4589-bbf8-c6468d8761e2.png)
 
 ### Parallel For Each
 
@@ -115,6 +122,10 @@ This activity iterates over a collection in parallel.
 
 The **Switch activity** evaluates multiple conditions and continue executing depending on the results.
 
+![CF_Switch](https://user-images.githubusercontent.com/80381121/146194345-f8d370d2-fb53-44fc-b091-5bc63d730c46.png)
+
 ### While
 
 The **While activity** executes while a given condition is true.
+
+![CF_While](https://user-images.githubusercontent.com/80381121/146194358-5caa8eb0-6dd4-4deb-8839-85e5b9245cd4.png)
