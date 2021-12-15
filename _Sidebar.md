@@ -3,7 +3,7 @@
 
 ### [Activities](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Activities)
 * [Control Flow](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow)
-* [Email](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Email)
+* [Email](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Send-Email)
 * [Primitives](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Primitives)
 * [HTTP](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/HTTP)
 * [Timers](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Timers)
