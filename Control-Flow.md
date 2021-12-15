@@ -6,11 +6,7 @@ A **control flow** defines a workflow of tasks to be executed, often a particula
 * [**For**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#For)
 * [**For Each**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#For-Each)
 * [**Fork**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Fork)
-* [**If/Else**]((https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#If/Else))
-* [**Join**]((https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Join))
-* [**Parallel For Each**]((https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Parallel-For-Each))
-* [**Switch**]((https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#Switch))
-* [**While**]((https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow#While))
+
 
 
 ### Break
