@@ -36,6 +36,16 @@ For example, if you have a workflow that handles a customer, you might set the w
 
 ### Set Transient Variable
 
+Sets a workflow variable that is stored transiently. This means that the variable will only exist for the duration of the current burst of execution.
+
+This is in contrast to the Set Variable activity, which will store the variable as part of the workflow instance.
+
+#### Properties
+
+| Property | Description  |
+| --- | --- |
+| Variable Name | The name of the variable to set. |
+| Value | The value to store in the variable. |
 
 ### Set Variable
 Sets a workflow variable that is stored **persistently** as part of the workflow instance.
