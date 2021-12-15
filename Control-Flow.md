@@ -46,6 +46,24 @@ The activity also removes any blocking activities within the scope of the curren
 ### For
 Models a looping construct that is similar to C#'s **for** statement where the loop executes from a starting number to a final number using a given step value.
 
+#### Properties
+
+| Property | Description |
+| --- | ---|
+| Start | The number to start from when performing the loop. |
+| End | The number to stop at when performing the loop. |
+| Step | The number to use when incrementing the current value. |
+| Operator	| The operator to use when comparing the current value against the End value. |
+
+
+#### Outcomes
+
+| Outcome | Description |
+| --- | --- |
+| Iterate | Scheduled for each iteration of the loop. When an iteration ends, the activity will automatically determine if another iteration should be scheduled. |
+| Done | Scheduled when the loop has finished. |
+
+
 ### For Each
 Models a looping construct that is similar to C#'s **foreach** statement where the loop iterates over a collection of objects.
 When providing an expression using **Json** or **JavaScript**, make sure that the expression evaluates to an **array**.
