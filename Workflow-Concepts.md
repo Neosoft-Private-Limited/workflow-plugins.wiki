@@ -9,6 +9,8 @@ Every workflow instance can have a set of **workflow variables**.
 
 A workflow variable is a simple _key/value pair_ stored as part of the workflow instance, and is useful to store information that can later be used by other activities.
 
+![SetVariable](https://user-images.githubusercontent.com/80381121/146196708-b9d43783-622d-4b7e-8de2-f078c8906f25.png)
+
 Workflow variables can be in **JavaScript** or **Liquid** Expression format.
 
 ### JavaScript Expression
@@ -50,11 +52,15 @@ You can thing of a signal as an event and consists of the following attributes:
 Workflow signals make it easy to publish a signal to multiple workflows or to signal a specific workflows, either via workflow _instance ID_ or _correlation ID_.
 
 **Send Signal activity** sends the specified signal.
+![SendSignal](https://user-images.githubusercontent.com/80381121/146196696-4962e99c-1f11-402c-9ee8-ee94eb4054b4.png)
 
 ### Signal Received
 
 **Signal Received activity** suspends workflow execution until the specified signal is received.
+![SignalReceived](https://user-images.githubusercontent.com/80381121/146196719-7d368def-288d-4197-a295-bb13e9c1f3fa.png)
 
 ### Correlate
 
 **Correlate activity** sets the CorrelationId of the workflow to a given value.
+
+![Correlate](https://user-images.githubusercontent.com/80381121/146196747-a78970b7-bc63-4539-ab78-60cf5514036a.png)
