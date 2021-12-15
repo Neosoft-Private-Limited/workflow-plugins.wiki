@@ -1,4 +1,4 @@
-Using Email activity we can send email from workflow.
+Using [**Email activity**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Send-Email) we can send email from workflow.
 
 ### NuGet Package
 
