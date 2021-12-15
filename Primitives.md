@@ -9,7 +9,30 @@ There are following Primitives in Elsa workflow,
 
 ### Set Context ID
 
+Sets the workflow instance's ContextId property using the specified value.
+
+This property works in conjunction with the configured Workflow Context of the workflow definition. When set, Elsa will try and load the workflow context using a custom workflow context provider defined by the application with the specified context ID.
+
+A context ID typically represents a unique identifier associated with a custom domain model.
+
+#### Properties
+
+| Name | Description  |
+| --- | --- |
+| Context Id | The value to set as the Context ID. |
+
 ### Set Name
+
+Sets the Name property of the workflow instance to the specified value. Setting a workflow name can be helpful when trying to identify workflow instances that are associated with domain models.
+
+For example, if you have a workflow that handles a customer, you might set the workflow instance's Name property to the customer's name. You can then search for workflow instances associated with this name.
+
+#### Properties
+
+| Name | Description  |
+| --- | --- |
+| Value | The value to set as the workflow instance's name. |
+
 
 ### Set Transient Variable
 
