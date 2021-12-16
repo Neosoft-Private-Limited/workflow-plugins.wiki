@@ -8,12 +8,12 @@ needed to deliver custom applications.
 ### Why ELSA Workflow?
 One of the main goals of ELSA is to **enable workflows in any .NET application** with **minimum effort** and **maximum extensibility**. This means that it should be easy to integrate workflow capabilities into your own application.
 
-## Benefits of Workflow
+### Benefits of Workflow
 
-### Fast Time to Value and Reduced Errors
-### Improved Connectivity
-### Flawless Deployments and Increased Productivity
-### Redundant Manual Tasks Eliminated
-### Easy Integrations
-### Increased trust, Transparency and Control
-### Improved Work Culture
+#### Fast Time to Value and Reduced Errors
+#### Improved Connectivity
+#### Flawless Deployments and Increased Productivity
+#### Redundant Manual Tasks Eliminated
+#### Easy Integrations
+#### Increased trust, Transparency and Control
+#### Improved Work Culture
