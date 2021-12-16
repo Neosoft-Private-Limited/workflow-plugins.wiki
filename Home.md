@@ -11,9 +11,34 @@ One of the main goals of ELSA is to **enable workflows in any .NET application**
 ### Benefits of Workflow
 
 * #### Fast Time to Value and Reduced Errors
+
+With workflow management systems, it is easier to prevent errors from occurring in the first place. And if they happen, your system pinpoints the exact location. You can work out the kinks and prevent the same errors from happening again.
+Developing and evolving applications faster means you will reduce your backlogs.
+
 * #### Improved Connectivity
+
+Workflow management systems connect multiple entities–people, software, and work culture. A workflow system draws data from different software tools and runs workflows between them. Most tasks need employees to use more than one application. Workflow systems function as facilitators that pass the baton.
+
 * #### Flawless Deployments and Increased Productivity
+
+Pre-deployment impact assessments that accounts for the entire portfolio of applications. 
+ Since all workflows are automated, teams save a lot of time sending emails and updating information in multiple tools. Employees don’t need to wait with crossed fingers for approvals to reach them. They can track the progress in the workflow system and stay in the loop. Everything happens quickly and smoothly.
+
 * #### Redundant Manual Tasks Eliminated
+
+With _workflow systems_, pre-defined business rules do the job for you. Configure the system to trigger steps based on conditions to automatically delegate tasks. For example, if you have a budget approval at hand, you can map the _workflow for approvals_ to reach the right job roles.
+
+
 * #### Easy Integrations
+
+Low-Code platforms simplify integration with existing systems and support the creation of APIs to fuel the next generation of applications.
+
 * #### Increased trust, Transparency and Control
+
+Micromanagement is greatly reduced. The duties of each job role are crystal clear with defined goals. Employees are informed on what they need to do, managers are comfortable delegating ownership over tasks.
+
+Workflow automation squeezes out shadow tasks. Everything happens out in the open, with more control over data accessibility than before. Admins can choose to display or hold back sensitive information to specific job roles or teams.
+
 * #### Improved Work Culture
+
+With many companies working remotely, there’s already enough emails and messages going around. A workflow tool helps keep work organized and trackable. Employees are more collaborative and goal-driven.
