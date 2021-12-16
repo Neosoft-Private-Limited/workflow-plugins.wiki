@@ -12,7 +12,7 @@ One of the main goals of ELSA is to **enable workflows in any .NET application**
 
 ### Fast Time to Value and Reduced Errors
 
-With workflow management systems, it is easier to prevent errors from occurring in the first place. And if they happen, your system pinpoints the exact location. You can work out the kinks and prevent the same errors from happening again.
+With **workflow management systems**, it is easier to prevent errors from occurring in the first place. And if they happen, your system pinpoints the exact location. You can work out the kinks and prevent the same errors from happening again.
 Developing and evolving applications faster means you will reduce your backlogs.
 
 ### Improved Connectivity
@@ -22,7 +22,7 @@ Workflow management systems connect multiple entities–people, software, and wo
 ### Flawless Deployments and Increased Productivity
 
 Pre-deployment impact assessments that accounts for the entire portfolio of applications. 
- Since all workflows are automated, teams save a lot of time sending emails and updating information in multiple tools. Employees don’t need to wait with crossed fingers for approvals to reach them. They can track the progress in the workflow system and stay in the loop. Everything happens quickly and smoothly.
+Since all workflows are automated, teams save a lot of time sending emails and updating information in multiple tools. Employees don’t need to wait with crossed fingers for approvals to reach them. They can track the progress in the workflow system and stay in the loop. Everything happens quickly and smoothly.
 
 ### Redundant Manual Tasks Eliminated
 
