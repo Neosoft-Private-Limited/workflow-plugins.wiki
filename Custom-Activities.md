@@ -82,7 +82,11 @@ Before we can actually use the activity on a workflow, we need to register it wi
 
 Now, start the web application and create a new workflow by adding _HTTP Endpoint activity_ with path **_/custom-activity_**. Then add a new activity named **Hello World Message**:
 
+![CustomActivity1](https://user-images.githubusercontent.com/80381121/146346229-4300ca93-646c-4fcd-926e-6b991744e785.png)
+
 Publish the workflow. The workflow will look like this:
+
+![CustomActivity2](https://user-images.githubusercontent.com/80381121/146346248-29799a51-d38f-4837-957b-1fc51c7d3841.png)
 
 Open Postman and execute the following request to invoke the workflow using the Elsa API:
 ```bash
@@ -90,4 +94,5 @@ https://localhost:5001/custom-activity
 ```
 The response should look like this in Terminal:
 
+![CustomActivity3](https://user-images.githubusercontent.com/80381121/146346279-467a42b0-bbf5-4d87-9c83-fbb82af59c2a.png)
 
