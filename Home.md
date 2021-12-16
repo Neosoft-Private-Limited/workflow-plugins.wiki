@@ -10,10 +10,10 @@ One of the main goals of ELSA is to **enable workflows in any .NET application**
 
 ### Benefits of Workflow
 
-#### Fast Time to Value and Reduced Errors
-#### Improved Connectivity
-#### Flawless Deployments and Increased Productivity
-#### Redundant Manual Tasks Eliminated
-#### Easy Integrations
-#### Increased trust, Transparency and Control
-#### Improved Work Culture
+* #### Fast Time to Value and Reduced Errors
+* #### Improved Connectivity
+* #### Flawless Deployments and Increased Productivity
+* #### Redundant Manual Tasks Eliminated
+* #### Easy Integrations
+* #### Increased trust, Transparency and Control
+* #### Improved Work Culture
