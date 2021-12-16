@@ -4,6 +4,9 @@ A **custom workflow activity** is a step created and used within the workflow en
 
 One of the great features of a custom workflow activity is that it can **take input parameters** and **generate output parameters**.
 
+***
+
+
 We will take a look at a simple activity called **_Hello World Activity_** that write the text Hello World to standard out.
 
 Creating a custom activity typically involves the following steps:
