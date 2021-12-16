@@ -45,3 +45,37 @@ In order for this activity to be easier to understand by users of the workflow d
     Description = "Write Hello World text to standard out."
     )]
 ```
+
+The **HelloWorld** activity class will look like:
+
+```bash
+using Elsa.Services;
+using Elsa.Attributes;
+using System;
+using Elsa.ActivityResults;
+
+namespace ElsaWorkflowServer.Activities
+{
+    [Activity(
+    Category = "Custom",
+    DisplayName = "Hello World Message",
+    Description = "Write Hello World text to standard out."
+    )]
+    public class HelloWorld : Activity
+    {
+        protected override IActivityExecutionResult OnExecute()
+        {
+            Console.WriteLine("Hello World!");
+
+            return Done();
+        }
+    }
+}
+```
+
+**Register Activity**:
+Before we can actually use the activity on a workflow, we need to register it with Elsa. To do that, update the **ConfigureServices** class of _Startup.cs_ file and add the following code right after the _.AddHttpActivities()_ invocation:
+
+```bash
+.AddActivity<HelloWorld>()
+```
