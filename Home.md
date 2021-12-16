@@ -10,7 +10,7 @@ One of the main goals of ELSA is to **enable workflows in any .NET application**
 
 ## Benefits of Workflow
 
-* ### Fast Time to Value and Reduced Errors
+### Fast Time to Value and Reduced Errors
 
 With workflow management systems, it is easier to prevent errors from occurring in the first place. And if they happen, your system pinpoints the exact location. You can work out the kinks and prevent the same errors from happening again.
 Developing and evolving applications faster means you will reduce your backlogs.
