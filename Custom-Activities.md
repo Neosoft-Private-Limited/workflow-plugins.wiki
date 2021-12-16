@@ -1,1 +1,44 @@
-Custom Activities
+### Description
+
+A **custom workflow activity** is a step created and used within the workflow engine. It allows you to add **complex processing steps** to your configurable workflows. If you want to achieve a business task within a workflow or dialog then custom workflow is an option.
+
+One of the great features of a custom workflow activity is that it can **take input parameters** and **generate output parameters**.
+
+We will take a look at a simple activity called **_Hello World Activity_** that write the text Hello World to standard out.
+
+Creating a custom activity typically involves the following steps:
+
+Create a new **Activities** folder in the Workflow project. Then create a new class called HelloWorld.
+
+```bash
+using Elsa.Services;
+using Elsa.Attributes;
+
+namespace ElsaWorkflowServer.Activities
+{
+    public class HelloWorld : Activity
+    {
+        protected override IActivityExecutionResult OnExecute()
+        {
+            Console.WriteLine("Hello World!");
+
+            return Done();
+        }
+    }
+}
+```
+The above code has the absolute minimum requirement to implement an activity by implementing the **IActivity** interface which is inherited from the **Activity** base class.
+
+The activity does two things:
+1. Perform some work (writing some text to the console).
+1. Return an **IActivityExecutionResult** - an **OutcomeResult** in this example.
+
+In order for this activity to be easier to understand by users of the workflow designer, it is recommended to provide a _**Category**_, _**DisplayName**_ and a _**Description**_ as metadata by applying the _**ActivityAttribute**_ on the class:
+
+```bash
+[Activity(
+    Category = "Custom",
+    DisplayName = "Hello World Message",
+    Description = "Write Hello World text to standard out."
+    )]
+```
