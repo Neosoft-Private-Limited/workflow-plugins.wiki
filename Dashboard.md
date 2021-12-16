@@ -1,3 +1,6 @@
+## Project
+Create a new, empty ASP.NET Core project and add the following NuGet packages.
+
 ### NuGet Packages
 We need to install some packages from NuGet Package Manager to use ELSA workflow.
 
