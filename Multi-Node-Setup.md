@@ -10,13 +10,13 @@ We have a **Single Node** setup and hosted the workflow in that using **IIS** as
 
 We have tested with 10000 numbers of requests.
 
-**The result of Multi-node testing is as shown below:** 
+**The result of Single-node testing is as shown below:** 
 
 ![MN_NGIXResult1](https://user-images.githubusercontent.com/80381121/146497541-58b34855-4ca4-4c5f-9e7a-cfe435f845ab.png)
 ![MN_NGIXResult2](https://user-images.githubusercontent.com/80381121/146497543-1e6cd8fa-2c5a-4cc3-a231-938c3410f0d8.png)
 ![MN_NGIXResult3](https://user-images.githubusercontent.com/80381121/146497531-1959865a-3c17-4365-af98-0595e293c862.png)
 
-**The result of single node testing is as shown below:** 
+
 
 ![MN_IISResult1](https://user-images.githubusercontent.com/80381121/146497536-37325751-b1b0-4ba0-aaf1-13204306457f.png)
 ![MN_IISResult2](https://user-images.githubusercontent.com/80381121/146497538-5ede5fc9-da6d-4b40-86bc-53a1c3829ca2.png)
