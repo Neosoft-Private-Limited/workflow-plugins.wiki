@@ -1,7 +1,5 @@
 We have <a href="https://github.com/NeoSOFT-Technologies/workflow-plugins/files/7733522/Workflow.pdf" >**OrderItems**</a> workflow as shown below: 
 
-<a href="https://github.com/NeoSOFT-Technologies/workflow-plugins/files/7733522/Workflow.pdf" >**OrderItems**</a>
-
 <img width="80%" height="700" src="https://user-images.githubusercontent.com/80381121/146495318-05c6b9b6-4893-4883-973e-8a15f545078a.PNG" /> 
 
 We have a **Multi-Node** setup and hosted the workflow in that using **NGINX** as shown below: 
