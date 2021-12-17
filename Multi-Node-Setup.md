@@ -59,3 +59,7 @@ We have tested with 10000 numbers of requests.
 ![MN_IISResult2](https://user-images.githubusercontent.com/80381121/146497538-5ede5fc9-da6d-4b40-86bc-53a1c3829ca2.png)
 ![MN_IISResult3](https://user-images.githubusercontent.com/80381121/146497540-6f55fe40-7fee-4101-bc5d-f4cc5cb2dd1f.png)
 
+**The result of Multi-node testing is as shown below:**
+
+![MN_NGIXResult4](https://user-images.githubusercontent.com/80381121/146549533-fa2e95f7-ca6e-4bc9-9739-80e4dfae400c.png)
+![MN_NGIXResult5](https://user-images.githubusercontent.com/80381121/146549546-53877367-1659-4f69-9999-71e3da783712.png)
