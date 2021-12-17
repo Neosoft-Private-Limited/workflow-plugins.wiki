@@ -1,4 +1,6 @@
-We have <a href="https://github.com/NeoSOFT-Technologies/workflow-plugins/files/7733522/Workflow.pdf" >**OrderItems**</a> workflow as shown below: 
+We have **OrderItems** workflow as shown below: 
+
+You can also get the workflow image by clicking <a href="https://github.com/NeoSOFT-Technologies/workflow-plugins/files/7733522/Workflow.pdf" >here</a>.
 
 <img width="80%" height="700" src="https://user-images.githubusercontent.com/80381121/146495318-05c6b9b6-4893-4883-973e-8a15f545078a.PNG" /> 
 
