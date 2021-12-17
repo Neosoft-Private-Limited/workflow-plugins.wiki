@@ -12,6 +12,39 @@ Here is the **Multi-Node Setup** using **NGINX** server:
 
 ![MultiNode](https://user-images.githubusercontent.com/80381121/146492262-0f72108f-5261-4119-af8b-cb094997b962.png)
 
+### Specifications
+#### Single-Node
+
+* API 
+   * Hosting IIS
+   * Server  2 Core Process / 4 GB RAM
+* ELSA  
+   * Hosting IIS 
+   * Server  2 Core Process / 4 GB RAM
+* MONGO DB 
+   * Server  2 Core Process / 4 GB RAM
+* Redis 
+   * Server  2 Core Process / 4 GB RAM
+
+#### Multi-Node
+
+* NGINX :
+   * Server  2 Core Process / 4 GB RAM
+
+* API 
+   * Hosting IIS
+   * Number of server : 1
+   * Server  2 Core Process / 4 GB RAM
+* ELSA  
+   * Hosting IIS 
+   * Number of server : 2
+   * Server  2 Core Process / 4 GB RAM
+* MONGO DB 
+   * Server  2 Core Process / 4 GB RAM
+* Redis 
+   * Server  2 Core Process / 4 GB RAM
+
+
 We have tested with 10000 numbers of requests.
 
 **The result of Single-node testing is as shown below:** 
