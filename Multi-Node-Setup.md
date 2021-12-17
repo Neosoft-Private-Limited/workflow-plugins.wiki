@@ -6,11 +6,11 @@ You can also get the workflow image by clicking <a href="https://github.com/NeoS
 
 We have a **Multi-Node** setup and hosted the workflow in that using **NGINX** as shown below: 
 
-![MultiNode](https://user-images.githubusercontent.com/80381121/146492262-0f72108f-5261-4119-af8b-cb094997b962.png)
+![SingleNode](https://user-images.githubusercontent.com/80381121/146537129-79a0723f-061f-45f7-9212-4b12e7703c97.png)
 
-We have tested with 3000 requests.
+We have tested with 10000 numbers of requests.
 
-**The result of Multi-node testing is as shown:** 
+**The result of Multi-node testing is as shown below:** 
 
 ![MN_NGIXResult1](https://user-images.githubusercontent.com/80381121/146497541-58b34855-4ca4-4c5f-9e7a-cfe435f845ab.png)
 ![MN_NGIXResult2](https://user-images.githubusercontent.com/80381121/146497543-1e6cd8fa-2c5a-4cc3-a231-938c3410f0d8.png)
