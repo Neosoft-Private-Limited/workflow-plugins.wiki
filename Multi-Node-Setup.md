@@ -22,4 +22,3 @@ We have tested with 3000 requests.
 ![MN_IISResult2](https://user-images.githubusercontent.com/80381121/146497538-5ede5fc9-da6d-4b40-86bc-53a1c3829ca2.png)
 ![MN_IISResult3](https://user-images.githubusercontent.com/80381121/146497540-6f55fe40-7fee-4101-bc5d-f4cc5cb2dd1f.png)
 
-**As it can be clearly seen that response time of NGINX is very less than the response time of IIS server.**
