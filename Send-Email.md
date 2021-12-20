@@ -39,16 +39,6 @@ Properties of SendEmail activity,
 
 
 
-We need to add **AddEmailActivities** in _Startup.cs_ file as shown below,
-
-```bash
-services
-  .AddElsa(elsa => elsa
-  .AddEmailActivities(elsaSection.GetSection("Smtp").Bind)
-  );
-```
-
-
 
 Run below command in Command Prompt to get the smtp docker email image at _localhost:3000_ webpage,
 
