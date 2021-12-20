@@ -20,6 +20,16 @@ services
   .AddEmailActivities(elsaSection.GetSection("Smtp").Bind)
   );
 ```
+We need to provide Smtp _Host_ and _Port_ in _appsetting.json_ file as shown below,
+
+```bash
+"Elsa": {
+    "Smtp": {
+      "Host": "localhost",
+      "Port": "2525"
+    },
+}
+```
 
 Add SendEmail Activity in workflow as shown below,
 ![Email1](https://user-images.githubusercontent.com/80381121/146138701-5c1c8d57-ce67-4679-8b1b-b8ffd18895df.png)
@@ -38,16 +48,7 @@ services
   );
 ```
 
-We need to provide Smtp _Host_ and _Port_ in _appsetting.json_ file as shown below,
 
-```bash
-"Elsa": {
-    "Smtp": {
-      "Host": "localhost",
-      "Port": "2525"
-    },
-}
-```
 
 Run below command in Command Prompt to get the smtp docker email image at _localhost:3000_ webpage,
 
