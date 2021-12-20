@@ -42,3 +42,6 @@ The result of Multi-node testing is as shown below:
 **Response time:**
 
 ![MN_NGIXResult6](https://user-images.githubusercontent.com/80381121/146744875-0f563a75-afc2-44a2-9e0e-95b36524206c.png)
+
+### Conclusions for Scenario 1
+**The time for processing requests exceeds the expected results.**
