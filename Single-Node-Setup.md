@@ -15,11 +15,23 @@ You can also get the workflow image by clicking <a href="https://github.com/NeoS
 
 Each Server : 2 Core Process / 4 GB RAM
 * API 
-   * Hosting IIS
+   * Hosting Server IIS
 * ELSA  
-   * Hosting IIS 
-* MONGO DB 
-* Redis 
+   * Hosting Server IIS 
+* MONGO DB Server
+* Redis Server
+
+### Scenario 1 
+
+* 10 concurrent users and No of repetition 1000 
+* Total Request 10000 
+* User submit Order summary 
+* Work flow Initiated 
+  1. Quantity service trigger 
+  1. Inventory service trigger 
+  1. Submit order service trigger 
+  1. Collate order status 
+* Work flow concluded   
 
 We have tested with 10000 numbers of requests.
 
