@@ -12,8 +12,8 @@
 
 ### [Custom Activities](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Custom-Activities)
 * [Hello World Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Custom-Activities#Hello-World-Activity)
-* [PAN Verification Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Custom-Activities)
-* [Bank Account Verification Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Custom-Activities)
+* [PAN Verification Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/PAN-Verification-Activity)
+* [Bank Account Verification Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Bank-Account-Verification-Activity)
 
 ### [ELSA Hosting](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Single-Node-Setup)
 * [Single-Node Setup](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Single-Node-Setup)
