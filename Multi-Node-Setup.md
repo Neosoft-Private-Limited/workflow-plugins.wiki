@@ -4,45 +4,23 @@ You can also get the workflow image by clicking <a href="https://github.com/NeoS
 
 <img width="80%" height="700" src="https://user-images.githubusercontent.com/80381121/146495318-05c6b9b6-4893-4883-973e-8a15f545078a.PNG" /> 
 
-We have a **Single Node** setup and hosted the workflow in that using **IIS** server as shown below: 
-
-![SingleNode](https://user-images.githubusercontent.com/80381121/146537129-79a0723f-061f-45f7-9212-4b12e7703c97.png)
-
 Here is the **Multi-Node Setup** using **NGINX** server: 
 
 ![MultiNode](https://user-images.githubusercontent.com/80381121/146492262-0f72108f-5261-4119-af8b-cb094997b962.png)
 
 ### Specifications
-#### Single-Node
-
-* API 
-   * Hosting IIS
-   * Server  2 Core Process / 4 GB RAM
-* ELSA  
-   * Hosting IIS 
-   * Server  2 Core Process / 4 GB RAM
-* MONGO DB 
-   * Server  2 Core Process / 4 GB RAM
-* Redis 
-   * Server  2 Core Process / 4 GB RAM
-
-#### Multi-Node
+Each Server : 2 Core Process / 4 GB RAM
 
 * NGINX :
-   * Server  2 Core Process / 4 GB RAM
-
 * API 
-   * Hosting IIS
+   * Hosting Kestrel
    * Number of server : 1
-   * Server  2 Core Process / 4 GB RAM
 * ELSA  
-   * Hosting IIS 
+   * Hosting Kestrel
    * Number of server : 2
-   * Server  2 Core Process / 4 GB RAM
+* RabbitMQ
 * MONGO DB 
-   * Server  2 Core Process / 4 GB RAM
 * Redis 
-   * Server  2 Core Process / 4 GB RAM
 
 
 We have tested with 10000 numbers of requests.
