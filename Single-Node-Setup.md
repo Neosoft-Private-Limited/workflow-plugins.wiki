@@ -6,7 +6,7 @@ You can also get the workflow image by clicking <a href="https://github.com/NeoS
 
 We have both **Single** and **Multi Node** Setup for this _OrderItems_ workflow.
 
-We have a **Single Node** setup and hosted the workflow in that using **IIS** server as shown below: 
+This is **Single Node** setup in which workflow is hosted using **IIS** server as shown below: 
 
 ![SingleNode](https://user-images.githubusercontent.com/80381121/146537129-79a0723f-061f-45f7-9212-4b12e7703c97.png)
 
