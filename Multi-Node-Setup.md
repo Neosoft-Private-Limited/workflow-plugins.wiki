@@ -15,12 +15,30 @@ Each Server : 2 Core Process / 4 GB RAM
    * Hosting Kestrel
    * Number of server : 2
 * RabbitMQ
-* MONGO DB 
-* Redis 
+* MONGO DB Server
+* Redis Server
 
+## Scenario 1
+* 10 concurrent users and No of repetition 30000 
+* Total Request 300000
+* User submit Order summary 
+* Work flow Initiated 
+  1. Quantity service trigger 
+  1. Inventory service trigger 
+  1. Submit order service trigger 
+  1. Collate order status 
+* Work flow concluded 
 
+The result of Multi-node testing is as shown below:
 
-**The result of Multi-node testing is as shown below:**
+**Requests:**
 
-![MN_NGIXResult4](https://user-images.githubusercontent.com/80381121/146549533-fa2e95f7-ca6e-4bc9-9739-80e4dfae400c.png)
-![MN_NGIXResult5](https://user-images.githubusercontent.com/80381121/146549546-53877367-1659-4f69-9999-71e3da783712.png)
+![MN_NGIXResult4](https://user-images.githubusercontent.com/80381121/146744882-b7590c3a-c668-494b-9a95-df69b047b305.png)
+
+**Statistics on requests:**
+
+![MN_NGIXResult5](https://user-images.githubusercontent.com/80381121/146744886-6c7e4114-a85f-424c-b5df-1bbca227edca.png)
+
+**Response time:**
+
+![MN_NGIXResult6](https://user-images.githubusercontent.com/80381121/146744875-0f563a75-afc2-44a2-9e0e-95b36524206c.png)
