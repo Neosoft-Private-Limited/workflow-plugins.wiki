@@ -6,7 +6,7 @@ One of the great features of a custom workflow activity is that it can **take in
 
 ***
 
-### Hello World Activity
+## Hello World Activity
 
 We will take a look at a simple activity called **_Hello World Activity_** that writes the text Hello World to standard out.
 
