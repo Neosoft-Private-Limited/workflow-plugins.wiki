@@ -19,7 +19,6 @@
 * [Single-Node Setup](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Single-Node-Setup)
 * [Multi-Node Setup](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Multi-Node-Setup)
 
-### [Stress Testing Result](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Stress-Testing-Result)
 
 ### [Sample Workflows](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 * [Customer Account](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Customer-Account)
