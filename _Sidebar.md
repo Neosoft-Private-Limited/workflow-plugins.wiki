@@ -11,7 +11,7 @@
 * [Workflow Concepts](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Workflow-Concepts)
 
 ### [Custom Activities](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Custom-Activities)
-* [Hello World Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Custom-Activities)
+* [Hello World Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Custom-Activities#Hello-World-Activity)
 * [PAN Verification Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Custom-Activities)
 * [Bank Account Verification Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Custom-Activities)
 
