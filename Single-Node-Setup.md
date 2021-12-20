@@ -9,7 +9,7 @@ We have a **Single Node** setup and hosted the workflow in that using **IIS** se
 ![SingleNode](https://user-images.githubusercontent.com/80381121/146537129-79a0723f-061f-45f7-9212-4b12e7703c97.png)
 
 ### Specifications
-#### Single-Node
+
 Each Server : 2 Core Process / 4 GB RAM
 * API 
    * Hosting IIS
