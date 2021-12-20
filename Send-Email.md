@@ -27,11 +27,7 @@ Add SendEmail Activity in workflow as shown below,
 Properties of SendEmail activity,
 ![Email2](https://user-images.githubusercontent.com/80381121/146139160-6722622b-1f81-4c70-9417-a38ba80d47f3.png)
 
-Using [**Email activity**](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Send-Email) we can send email from workflow.
 
-### NuGet Package
-
-We need to install **Elsa.Activities.Email** package from NuGet Package Manager to use Email Activity. This package provides the **SendEmail** activity.
 
 We need to add **AddEmailActivities** in _Startup.cs_ file as shown below,
 
