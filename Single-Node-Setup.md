@@ -82,7 +82,7 @@ The result of Single-node testing is as shown below:
 ![MN_IISResult3](https://user-images.githubusercontent.com/80381121/146497540-6f55fe40-7fee-4101-bc5d-f4cc5cb2dd1f.png)
 
 ### Conclusions for Scenario 2
-**The time for processing requests does not exceed the expected results. **
+**The time for processing requests does not exceed the expected results.**
 
  
 
