@@ -1,5 +1,3 @@
-### PAN Verification Activity
-
 **PAN Verification Activity** verifies the PAN Number.
 
 The **PanVerification** class under Activities folder will look like:
