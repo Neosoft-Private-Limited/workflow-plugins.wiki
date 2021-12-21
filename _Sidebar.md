@@ -17,9 +17,9 @@
 
 ### [ELSA Persistence Providers](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers)
 * [SQL Server](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers#SQL-Server)
-* [MySQL](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers)
-* [MongoDB](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers)
-* [PostgreSQL](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers)
+* [MySQL](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers#MySQL)
+* [MongoDB](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers#MongoDB)
+* [PostgreSQL](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers#PostgreSQL)
 
 
 
