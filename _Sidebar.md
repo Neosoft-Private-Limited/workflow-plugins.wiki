@@ -28,6 +28,10 @@
 * [Distributed Hosting Setup](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Distributed-Hosting-Setup)
 
 
+### [Workflow Tutorial](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Single-Node-Setup)
+* [Expense Claim](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Single-Node-Setup)
+
+
 ### [Sample Workflows](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 * [Customer Account](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Customer-Account)
 * [Expense Claim](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Expense-Claim)
