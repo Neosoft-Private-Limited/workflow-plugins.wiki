@@ -1,6 +1,5 @@
 ### Workflow Tutorial 
-
-[Untitled-1.pdf](https://github.com/NeoSOFT-Technologies/workflow-plugins/files/7755591/Untitled-1.pdf)
+Explanation of this workflow is as follow : [Untitled-1.pdf](https://github.com/NeoSOFT-Technologies/workflow-plugins/files/7755591/Untitled-1.pdf)
 
 ![localhost_5001_workflow-definitions_a24ea81e689746d0a8496a57f5c73be3(HighRes Screenshot”)](https://user-images.githubusercontent.com/80381121/146934560-a2bcd8d3-47d8-49f6-b5cd-a70cee36a638.png)
 
