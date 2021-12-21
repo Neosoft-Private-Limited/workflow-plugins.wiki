@@ -1,6 +1,6 @@
-### Multi-Node setup for **OrderItems** workflow
+### Distributed Hosting setup for **OrderItems** workflow
 
-Here is the **Multi-Node Setup** using **NGINX** server: 
+Here is the **Distributed Hosting Setup** using **NGINX** server: 
 
 ![MultiNode](https://user-images.githubusercontent.com/80381121/146492262-0f72108f-5261-4119-af8b-cb094997b962.png)
 
