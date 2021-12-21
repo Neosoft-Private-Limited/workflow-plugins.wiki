@@ -5,10 +5,9 @@
 Since workflows are typically long running processes, they will need to be persisted to storage between steps. There are several **persistence providers** available as separate **Nuget packages** like:
 
 * **SQL Server : (Elsa.Persistence.EntityFramework.SqlServer)** 
-* **MySQL**
-* **Sqlite**
-* **MongoDB**
-* **PostgreSQL**
+* **MySQL : (Elsa.Persistence.EntityFramework.MySql)**
+* **MongoDB : (Elsa.Persistence.MongoDb)**
+* **PostgreSQL : (YesSql.Provider.PostgreSql)**
 
 ### SQL Server
 
@@ -22,5 +21,51 @@ using Elsa.Persistence.EntityFramework.SqlServer
 public void ConfigureServices(IServiceCollection services)
 {
     services.AddElsa(options => options.UseEntityFrameworkPersistence(ef => ef.UseSqlServer("Server=local;Database=Elsa")));
+}
+```
+
+
+### MySQL
+
+To use SQL Server as the EF Core provider, add the **Elsa.Persistence.EntityFramework.MySql** package.
+
+Then update your Startup class as follows:
+
+```bash
+using Elsa.Persistence.EntityFramework.MySql
+
+public void ConfigureServices(IServiceCollection services)
+{
+    services.AddElsa(options => options.UseEntityFrameworkPersistence(ef => ef.UseMySql("Server=localhost;Port=3306;Database=elsa;User=myuser;Password=mypassword;")));
+}
+```
+
+### MongoDB
+
+To use SQL Server as the EF Core provider, add the **Elsa.Persistence.MongoDb** package.
+
+Then update your Startup class as follows:
+
+```bash
+using Elsa.Persistence.MongoDb
+
+public void ConfigureServices(IServiceCollection services)
+{
+    services.AddElsa(options => options.UseMongoDbPersistence(options => options.ConnectionString = "mongodb://localhost:27017/Elsa"));
+}
+```
+
+### SQL Server
+
+To use SQL Server as the EF Core provider, add the **YesSql.Provider.PostgreSql** package.
+
+Then update your Startup class as follows:
+
+```bash
+using Elsa.Persistence.YesSql
+
+public void ConfigureServices(IServiceCollection services)
+{
+    services.AddElsa(options => options.UseYesSqlPersistence(config => config.UsePostgreSql("Server=127.0.0.1;Port=5432;Database=elsa;User Id=postgres;Password=password;")));
 }
 ```
