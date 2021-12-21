@@ -7,7 +7,8 @@ Since workflows are typically long running processes, they will need to be persi
 * **SQL Server : (Elsa.Persistence.EntityFramework.SqlServer)** 
 * **MySQL : (Elsa.Persistence.EntityFramework.MySql)**
 * **MongoDB : (Elsa.Persistence.MongoDb)**
-* **PostgreSQL : (YesSql.Provider.PostgreSql)**
+* **Postgre : (YesSql.Provider.PostgreSql)**
+
 
 ### SQL Server
 
@@ -55,7 +56,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-### SQL Server
+### Postgres
 
 To use SQL Server as the EF Core provider, add the **YesSql.Provider.PostgreSql** package.
 
