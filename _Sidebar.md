@@ -16,6 +16,12 @@
 * [Bank Account Verification Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Bank-Account-Verification-Activity)
 
 ### [ELSA Persistence Providers](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers)
+* [SQL Server](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers#SQL-Server)
+* [MySQL](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers)
+* [MongoDB](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers)
+* [PostgreSQL](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers)
+
+
 
 ### [ELSA Hosting](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Single-Node-Setup)
 * [Single-Node Setup](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Single-Node-Setup)
