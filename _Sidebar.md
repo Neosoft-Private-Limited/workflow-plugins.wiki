@@ -18,7 +18,7 @@
 
 ### [ELSA Hosting](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Single-Node-Setup)
 * [Single-Node Setup](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Single-Node-Setup)
-* [Multi-Node Setup](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Multi-Node-Setup)
+* [Distributed Hosting Setup](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Distributed-Hosting-Setup)
 
 
 ### [Sample Workflows](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
