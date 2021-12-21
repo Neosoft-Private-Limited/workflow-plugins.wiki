@@ -43,7 +43,7 @@ public void ConfigureServices(IServiceCollection services)
 
 ### MongoDB
 
-To use SQL Server as the EF Core provider, add the **Elsa.Persistence.MongoDb** package.
+To configure Elsa with MongoDB, add the **Elsa.Persistence.MongoDb** package.
 
 Then update your Startup class as follows:
 
@@ -58,7 +58,7 @@ public void ConfigureServices(IServiceCollection services)
 
 ### PostgreSQL
 
-To use SQL Server as the EF Core provider, add the **YesSql.Provider.PostgreSql** package.
+To configure Elsa with PostreSQL, add the **YesSql.Provider.PostgreSql** package.
 
 Then update your Startup class as follows:
 
