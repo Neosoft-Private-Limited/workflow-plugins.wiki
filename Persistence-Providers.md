@@ -4,10 +4,10 @@
 
 Since workflows are typically long running processes, they will need to be persisted to storage between steps. There are several **persistence providers** available as separate **Nuget packages** like:
 
-* **SQL Server : (Elsa.Persistence.EntityFramework.SqlServer)** 
-* **MySQL : (Elsa.Persistence.EntityFramework.MySql)**
-* **MongoDB : (Elsa.Persistence.MongoDb)**
-* **Postgre : (YesSql.Provider.PostgreSql)**
+* **SQL Server : Elsa.Persistence.EntityFramework.SqlServer** 
+* **MySQL : Elsa.Persistence.EntityFramework.MySql**
+* **MongoDB : Elsa.Persistence.MongoDb**
+* **PostgreSQL : YesSql.Provider.PostgreSql**
 
 
 ### SQL Server
@@ -56,7 +56,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-### Postgres
+### PostgreSQL
 
 To use SQL Server as the EF Core provider, add the **YesSql.Provider.PostgreSql** package.
 
