@@ -4,7 +4,7 @@
 
 Since workflows are typically long running processes, they will need to be persisted to storage between steps. There are several **persistence providers** available as separate **Nuget packages** like:
 
-* **SQL Server** (Elsa.Persistence.EntityFramework.SqlServer)
+* **SQL Server : (Elsa.Persistence.EntityFramework.SqlServer)** 
 * **MySQL**
 * **Sqlite**
 * **MongoDB**
