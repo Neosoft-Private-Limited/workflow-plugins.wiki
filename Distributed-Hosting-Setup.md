@@ -35,7 +35,7 @@ Each Server : 2 Core Process / 4 GB RAM
 **End:  14-12-2021, 20:10** 
 
 
-The result of Multi-node testing is as shown below:
+The result of Distributed hosting testing is as shown below:
 
 **Requests:**
 
