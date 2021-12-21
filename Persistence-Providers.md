@@ -24,7 +24,7 @@ public void ConfigureServices(IServiceCollection services)
     services.AddElsa(options => options.UseEntityFrameworkPersistence(ef => ef.UseSqlServer("Server=local;Database=Elsa")));
 }
 ```
-
+By default, Elsa will use the following connection string when using SQLite: **"Data Source=elsa.sqlite.db;Cache=Shared;"**. You can override this by importing the **Elsa.Persistence.EntityFramework.SqlServer** namespace to make available the default **UseSqlServer()** extension method that accepts a connection string as shown above.
 
 ### MySQL
 
