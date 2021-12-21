@@ -1,7 +1,6 @@
 ### [Home](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 * [ELSA Workflow](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 * [ELSA Workflow Dashboard](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Dashboard)
-* [ELSA Persistence Providers](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers)
 
 ### [Activities](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Activities)
 * [Control Flow](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow)
@@ -15,6 +14,8 @@
 * [Hello World Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Custom-Activities#Hello-World-Activity)
 * [PAN Verification Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/PAN-Verification-Activity)
 * [Bank Account Verification Activity](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Bank-Account-Verification-Activity)
+
+### [ELSA Persistence Providers](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Persistence-Providers)
 
 ### [ELSA Hosting](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Single-Node-Setup)
 * [Single-Node Setup](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Single-Node-Setup)
