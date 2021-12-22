@@ -8,32 +8,49 @@
 Explanation for highlighted activities are as follows:
 
 ### HTTP Endpoint
-HTTP Endpoint activity handles an incoming HTTP request. It allows to specify a relative path on your workflow server's domain.
+
+HTTP Endpoint activity handles an **incoming HTTP request**. It allows to specify a relative path on your workflow server's domain.
+
 ![HttpEndpoint1](https://user-images.githubusercontent.com/80381121/147066216-51d3b834-fe5b-4400-9ceb-58385532a445.png)
+
 You need to specify **Path** for the incoming HTTP request as follows:
+
 ![HttpEndpoint2](https://user-images.githubusercontent.com/80381121/147066232-85b31a1b-1371-4592-88bd-22db5023ba3f.png)
 
 ### Fork
+
 The Fork activity simply forks workflow execution into multiple branches. 
+
 ![CF_Fork](https://user-images.githubusercontent.com/80381121/147066288-6e9ae881-2bf3-4898-a7ee-b5d071e12942.png)
-While adding this activity, you have to specify a list of one or more branch names. These branch names will be scheduled as activity outcomes.
+
+While adding this activity, you have to specify a list of one or more **branch names**. These branch names will be scheduled as activity **outcomes**.
+
 ![CF_Fork2](https://user-images.githubusercontent.com/80381121/147066306-ce7b62e6-636e-4c1b-b6da-a7389a77b7cb.png)
 
 ### Signal Received
 
-Signal Received activity suspends workflow execution until the specified signal is received.
+Signal Received activity** suspends** workflow execution until the specified signal is received.
+
 ![SignalReceived](https://user-images.githubusercontent.com/80381121/147066345-41ce7a88-b9cf-4a81-893b-3ec7449e901a.png)
+
 You need to specify the name of the signal to wait for.
+
 ![SignalReceived2](https://user-images.githubusercontent.com/80381121/147066356-f595813a-0a5b-403a-8f8a-1c02f26762ea.png)
 
 ### HTTP Redirect
+
 HTTP Redirect activity writes an HTTP redirect response.
+
 ![HttpRedirect1](https://user-images.githubusercontent.com/80381121/147066407-4daa2db8-567c-4c22-9fa8-c8a2421dd203.png)
-You need to specify the redirect URL.
+
+You need to specify the **redirect URL**.
+
 ![HttpRedirect2](https://user-images.githubusercontent.com/80381121/147066416-361750a9-77c4-483d-be1a-0b99da3702dc.png)
 
 ### Send Email
+
 The Send Email Activity enables you to send email from a Workflow.
+
 ![Email1](https://user-images.githubusercontent.com/80381121/147066480-8903585f-f7b1-4e3d-92db-1c17524e7146.png)
 
 Email activity has the following settings:
@@ -42,4 +59,5 @@ Email activity has the following settings:
 * Subject
 * Body
 * Attachments
+
 ![Email3](https://user-images.githubusercontent.com/80381121/147066490-102422ad-3bdb-4905-a31a-90fbb2c436c5.png)
