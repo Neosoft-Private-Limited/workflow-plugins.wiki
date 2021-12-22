@@ -8,4 +8,24 @@
 Explanation for highlighted activities are as follows:
 
 ### HTTP Endpoint
+![HttpEndpoint1](https://user-images.githubusercontent.com/80381121/147066216-51d3b834-fe5b-4400-9ceb-58385532a445.png)
+![HttpEndpoint2](https://user-images.githubusercontent.com/80381121/147066232-85b31a1b-1371-4592-88bd-22db5023ba3f.png)
 
+### Fork
+![CF_Fork](https://user-images.githubusercontent.com/80381121/147066288-6e9ae881-2bf3-4898-a7ee-b5d071e12942.png)
+![CF_Fork2](https://user-images.githubusercontent.com/80381121/147066306-ce7b62e6-636e-4c1b-b6da-a7389a77b7cb.png)
+
+### Signal Received
+
+![SignalReceived](https://user-images.githubusercontent.com/80381121/147066345-41ce7a88-b9cf-4a81-893b-3ec7449e901a.png)
+![SignalReceived2](https://user-images.githubusercontent.com/80381121/147066356-f595813a-0a5b-403a-8f8a-1c02f26762ea.png)
+
+### HTTP Redirect
+
+![HttpRedirect1](https://user-images.githubusercontent.com/80381121/147066407-4daa2db8-567c-4c22-9fa8-c8a2421dd203.png)
+![HttpRedirect2](https://user-images.githubusercontent.com/80381121/147066416-361750a9-77c4-483d-be1a-0b99da3702dc.png)
+
+### Send Email
+
+![Email1](https://user-images.githubusercontent.com/80381121/147066480-8903585f-f7b1-4e3d-92db-1c17524e7146.png)
+![Email3](https://user-images.githubusercontent.com/80381121/147066490-102422ad-3bdb-4905-a31a-90fbb2c436c5.png)
