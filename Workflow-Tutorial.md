@@ -4,6 +4,8 @@
 ![ExpenseClaim5](https://user-images.githubusercontent.com/80381121/147062800-1271d309-9c03-4c5a-bba1-045537d57795.png)
 ![ExpenseClaim6](https://user-images.githubusercontent.com/80381121/147062805-18045863-5515-46c9-9f09-c40bba93aa04.png)
 
-### Description
+## Activity Explanation
 Explanation for highlighted activities are as follows:
+
+### HTTP Endpoint
 
