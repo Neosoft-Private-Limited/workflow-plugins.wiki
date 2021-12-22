@@ -9,3 +9,5 @@ Explanation for highlighted activities are as follows:
 
 ### For Each
 ![CF_ForEach](https://user-images.githubusercontent.com/80381121/146194312-49143c5a-2817-4af5-82b4-c2ac17131eac.png)
+
+![CF_ForEach2](https://user-images.githubusercontent.com/80381121/147079415-50657488-16de-496b-ae89-1cb4c0a060bb.png)
