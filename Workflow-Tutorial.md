@@ -8,4 +8,7 @@ Explanation of this workflow is as follow : [Untitled-1.pdf](https://github.com/
 ![localhost_5001_workflow-definitions_a24ea81e689746d0a8496a57f5c73be3(HighRes Screenshot”) (2)](https://user-images.githubusercontent.com/80381121/146934562-d96f6960-060f-4437-8810-fc002cd0dbea.png)
 
 
+
 ![ExpenseClaim1](https://user-images.githubusercontent.com/80381121/147050532-e9bec648-d2e1-4d07-bf16-d66b58f8fbc6.png)
+![ExpenseClaim2](https://user-images.githubusercontent.com/80381121/147060984-a9cfcdb7-db90-4206-8be3-6df06dc6427d.png)
+![ExpenseClaim3](https://user-images.githubusercontent.com/80381121/147060994-d5f1f1a9-0956-47be-9205-27e52af62e87.png)
