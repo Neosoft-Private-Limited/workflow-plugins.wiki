@@ -30,7 +30,7 @@
 
 ### [Workflow Tutorial](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Workflow-Tutorial)
 * [Expense Claim](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Workflow-Tutorial)
-* [Order Items](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/OrderItemsTutorial)
+* [Order Items](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Order-Items-Tutorial)
 
 
 ### [Sample Workflows](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
