@@ -8,6 +8,25 @@
 Explanation for highlighted activities are as follows:
 
 ### For Each
+
+Models a looping construct that is similar to C#'s **foreach** statement where the loop iterates over a collection of objects.
+When providing an expression using **Json** or **JavaScript**, make sure that the expression evaluates to an **array**.
+
+#### Properties
+
+| Property | Description |
+| --- | ---|
+| Items | A collection of objects to iterate over. |
+
+#### Outcomes
+
+| Outcome | Description |
+| --- | --- |
+| Iterate | Scheduled for each iteration of the loop. When an iteration ends, the activity will automatically determine if another iteration should be scheduled. |
+| Done | Scheduled when the loop has finished. |
+
 ![CF_ForEach](https://user-images.githubusercontent.com/80381121/146194312-49143c5a-2817-4af5-82b4-c2ac17131eac.png)
+
+The loop will iterate over **Order Items**. 
 
 ![CF_ForEach2](https://user-images.githubusercontent.com/80381121/147079415-50657488-16de-496b-ae89-1cb4c0a060bb.png)
