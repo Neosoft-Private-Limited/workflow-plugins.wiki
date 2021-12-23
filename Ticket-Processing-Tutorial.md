@@ -24,17 +24,32 @@ If you have a **True outcome**, it executes immediately and then the Done branch
 But if you have a **False outcome**, it's waiting on the Done branch before execution.
 
 ![CF_IfElse](https://user-images.githubusercontent.com/80381121/147090902-7bab114f-e9d9-4691-8571-1cc190277f92.png)
+
+This activity will check if the **Priority** is high or not.
+
 ![CF_IfElse2](https://user-images.githubusercontent.com/80381121/147090904-36fe06a4-1fd9-4926-9160-3326b1fe4477.png)
 
 ***
 
 ### 2. Correlate 
+
+Correlate activity sets the **CorrelationId** of the workflow to a given value. Elsa enables you to **_correlate_** workflows with a application-specific values. These values can be anything, but typically represent an _identifier of an entity in your domain_.
+
 ![Correlate1](https://user-images.githubusercontent.com/80381121/147090907-fdeb6f7b-a345-4948-8c36-23b763b0f7ce.png)
+
+This will set **TicketId** as **CorrelationId**.
+
 ![Correlate2](https://user-images.githubusercontent.com/80381121/147090909-00049ef3-f299-497a-9e0b-1fef0ac9abaf.png)
 
 ***
 
 ### 3. Timer
 
+Timer triggers at a **specified interval**. It is used to create a **delay** in the workflow to prevent the immediate triggering of a subsequent event/activity.
+In a workflow whenever a timer node is encountered, then the workflow execution will be **paused for the configured amount of minutes/hours** and resume from it when the delay time elapses.
+
 ![Timer2](https://user-images.githubusercontent.com/80381121/147090920-64635042-6a56-4f2f-9c33-28eaca649bbe.png)
+
+Here we have **One minute** time interval.
+
 ![Timer3](https://user-images.githubusercontent.com/80381121/147090922-8f9e257a-da5e-4744-b6e3-148e76794cb8.png)
