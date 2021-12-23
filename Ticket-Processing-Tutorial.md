@@ -1,5 +1,7 @@
 ## Ticket Processing Workflow
 
+You can get the source code for this workflow [here](https://github.com/NeoSOFT-Technologies/workflow-plugins/tree/main/src).
+
 ![TicketProcessing1](https://user-images.githubusercontent.com/80381121/147090911-8a1fae51-2357-4e40-8fc6-b8fdcf8f8ac6.png)
 ![TicketProcessing2](https://user-images.githubusercontent.com/80381121/147090912-db8a8a13-72f1-477e-bcce-7bff8a308dd9.png)
 ![TicketProcessing3](https://user-images.githubusercontent.com/80381121/147090913-935b90f6-7985-46e5-ad46-2cda9cc50b65.png)
@@ -11,16 +13,28 @@
 ## Activity Explanation
 Explanation for highlighted activities are as follows:
 
-### If/Else
+***
+
+### 1. If/Else
+
+The **If/Else activity** evaluates a **Boolean expression** and continue execution depending on the result.
+
+The If/Else has three branches : **True**, **False** and **Done**.
+If you have a **True outcome**, it executes immediately and then the Done branch is executed.
+But if you have a **False outcome**, it's waiting on the Done branch before execution.
 
 ![CF_IfElse](https://user-images.githubusercontent.com/80381121/147090902-7bab114f-e9d9-4691-8571-1cc190277f92.png)
 ![CF_IfElse2](https://user-images.githubusercontent.com/80381121/147090904-36fe06a4-1fd9-4926-9160-3326b1fe4477.png)
 
-### Correlate 
+***
+
+### 2. Correlate 
 ![Correlate1](https://user-images.githubusercontent.com/80381121/147090907-fdeb6f7b-a345-4948-8c36-23b763b0f7ce.png)
 ![Correlate2](https://user-images.githubusercontent.com/80381121/147090909-00049ef3-f299-497a-9e0b-1fef0ac9abaf.png)
 
-### Timer
+***
+
+### 3. Timer
 
 ![Timer2](https://user-images.githubusercontent.com/80381121/147090920-64635042-6a56-4f2f-9c33-28eaca649bbe.png)
 ![Timer3](https://user-images.githubusercontent.com/80381121/147090922-8f9e257a-da5e-4744-b6e3-148e76794cb8.png)
