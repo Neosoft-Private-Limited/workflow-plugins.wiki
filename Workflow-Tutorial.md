@@ -1,12 +1,15 @@
 ## Expense Claim Workflow
 
 You can get the source code for this workflow [here](https://github.com/NeoSOFT-Technologies/workflow-plugins/tree/main/src).
+
 ![ExpenseClaim4](https://user-images.githubusercontent.com/80381121/147062793-86be93d3-e39c-4bde-8560-5a5b265df7da.png)
 ![ExpenseClaim5](https://user-images.githubusercontent.com/80381121/147062800-1271d309-9c03-4c5a-bba1-045537d57795.png)
 ![ExpenseClaim6](https://user-images.githubusercontent.com/80381121/147062805-18045863-5515-46c9-9f09-c40bba93aa04.png)
 
 ## Activity Explanation
 Explanation for highlighted activities are as follows:
+
+***
 
 ### HTTP Endpoint
 
@@ -18,6 +21,8 @@ You need to specify **Path** for the incoming HTTP request as follows:
 
 ![HttpEndpoint2](https://user-images.githubusercontent.com/80381121/147066232-85b31a1b-1371-4592-88bd-22db5023ba3f.png)
 
+***
+
 ### Fork
 
 The Fork activity simply forks workflow execution into multiple branches. 
@@ -27,6 +32,8 @@ The Fork activity simply forks workflow execution into multiple branches.
 While adding this activity, you have to specify a list of one or more **branch names**. These branch names will be scheduled as activity **outcomes**.
 
 ![CF_Fork2](https://user-images.githubusercontent.com/80381121/147066306-ce7b62e6-636e-4c1b-b6da-a7389a77b7cb.png)
+
+***
 
 ### Signal Received
 
@@ -38,6 +45,8 @@ You need to specify the name of the signal to wait for.
 
 ![SignalReceived2](https://user-images.githubusercontent.com/80381121/147066356-f595813a-0a5b-403a-8f8a-1c02f26762ea.png)
 
+***
+
 ### HTTP Redirect
 
 HTTP Redirect activity writes an HTTP redirect response.
@@ -47,6 +56,8 @@ HTTP Redirect activity writes an HTTP redirect response.
 You need to specify the **redirect URL**.
 
 ![HttpRedirect2](https://user-images.githubusercontent.com/80381121/147066416-361750a9-77c4-483d-be1a-0b99da3702dc.png)
+
+***
 
 ### Send Email
 
