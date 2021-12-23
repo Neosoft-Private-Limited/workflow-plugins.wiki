@@ -11,7 +11,7 @@ Explanation for highlighted activities are as follows:
 
 ***
 
-### HTTP Endpoint
+### 1. HTTP Endpoint
 
 HTTP Endpoint activity handles an **incoming HTTP request**. It allows to specify a relative path on your workflow server's domain.
 
@@ -23,7 +23,7 @@ You need to specify **Path** for the incoming HTTP request as follows:
 
 ***
 
-### Fork
+### 2. Fork
 
 The Fork activity simply forks workflow execution into multiple branches. 
 
@@ -35,7 +35,7 @@ While adding this activity, you have to specify a list of one or more **branch n
 
 ***
 
-### Signal Received
+### 3. Signal Received
 
 Signal Received activity** suspends** workflow execution until the specified signal is received.
 
@@ -47,7 +47,7 @@ You need to specify the name of the signal to wait for.
 
 ***
 
-### HTTP Redirect
+### 4. HTTP Redirect
 
 HTTP Redirect activity writes an HTTP redirect response.
 
@@ -59,7 +59,7 @@ You need to specify the **redirect URL**.
 
 ***
 
-### Send Email
+### 5. Send Email
 
 The Send Email Activity enables you to send email from a Workflow.
 
