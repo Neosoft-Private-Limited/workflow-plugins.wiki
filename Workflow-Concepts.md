@@ -61,6 +61,6 @@ Workflow signals make it easy to publish a signal to multiple workflows or to si
 
 ### Correlate
 
-**Correlate activity** sets the CorrelationId of the workflow to a given value.
+**Correlate activity** sets the CorrelationId of the workflow to a given value. Elsa enables you to **_correlate_** workflows with a application-specific values. These values can be anything, but typically represent an _identifier of an entity in your domain_.
 
 ![Correlate](https://user-images.githubusercontent.com/80381121/146196747-a78970b7-bc63-4539-ab78-60cf5514036a.png)
