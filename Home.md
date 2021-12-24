@@ -8,7 +8,7 @@ needed to deliver custom applications.
 ### Why ELSA Workflow?
 One of the main goals of ELSA is to **enable workflows in any .NET application** with **minimum effort** and **maximum extensibility**. This means that it should be easy to integrate workflow capabilities into your own application.
 
-Inter Process Integration
+#### Inter Process Integration
 
 **Workflow integration** is the process of **connecting** your applications, typically via their application programming interfaces. Once connected, data can move freely between the apps, allowing your team to access the information they need to manage their day-to-day work.
 
