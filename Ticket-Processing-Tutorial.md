@@ -1,6 +1,6 @@
 ## Ticket Processing Workflow
 
-You can get the source code for this workflow [here](https://github.com/NeoSOFT-Technologies/workflow-plugins/tree/main/src).
+You can get all the details of this workflow [here](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Ticket-Processing).
 
 ![TicketProcessing1](https://user-images.githubusercontent.com/80381121/147090911-8a1fae51-2357-4e40-8fc6-b8fdcf8f8ac6.png)
 ![TicketProcessing2](https://user-images.githubusercontent.com/80381121/147090912-db8a8a13-72f1-477e-bcce-7bff8a308dd9.png)
