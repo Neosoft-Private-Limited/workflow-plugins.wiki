@@ -32,6 +32,7 @@
 * [Expense Claim](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Workflow-Tutorial)
 * [Order Items](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Order-Items-Tutorial)
 * [Ticket Processing](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Ticket-Processing-Tutorial)
+* [How to run Project](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/How-to-run-Project)
 
 
 ### [Sample Workflows](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
