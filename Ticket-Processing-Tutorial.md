@@ -1,5 +1,14 @@
 ## Ticket Processing Workflow
 
+### Description
+Short-running Workflows can be useful to implement a business rules engine, while long-running workflows greatly simplify the implementation of complex processes that involve coordinating between multiple agents (users & machines).
+
+Ticketing feature is basically used to track issues related to agents, or events. A ticket is a work request created in response to a situation that requires further investigation.
+
+Below is a simplified process flow for an Ticket processing.
+
+![ticket-proccessing-workflow](https://user-images.githubusercontent.com/88362571/141998294-120dee36-1cbb-4f5d-beb0-59f9dda1bd16.png)
+
 You can get all the details of this workflow [here](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Ticket-Processing).
 
 ![TicketProcessing1](https://user-images.githubusercontent.com/80381121/147090911-8a1fae51-2357-4e40-8fc6-b8fdcf8f8ac6.png)
