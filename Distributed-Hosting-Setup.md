@@ -2,7 +2,7 @@
 
 Here is the **Distributed Hosting Setup** using **NGINX** server: 
 
-![MultiNode](https://user-images.githubusercontent.com/80381121/146492262-0f72108f-5261-4119-af8b-cb094997b962.png)
+![MultiNode2](https://user-images.githubusercontent.com/80381121/147354133-5acaeb8f-d6e1-44c1-85b1-36a29e19311c.png)
 
 ### Specifications
 Each Server : 2 Core Process / 4 GB RAM
