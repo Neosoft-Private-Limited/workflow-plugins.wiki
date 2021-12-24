@@ -1,5 +1,13 @@
 ## Expense Claim Workflow
 
+### Description
+Employees need to submit expense forms for their managers to approve, but if they all send them by e-mail, managers will find it difficult to keep track. Hence in this workflow, we have used the email format application that would be submitted by the employees. The process consists of an approval decision task, followed by an administrative task to pay the expense claim.
+
+The manager may choose to only reject some items on the claim, in which case the process includes an additional task to list the rejected items, so that the person who pays the expense claim can recalculate the total.
+
+### Workflow Diagram
+![ExpenseClaimWorkflow](https://user-images.githubusercontent.com/80381121/143547596-c6222785-6454-4aee-8ed1-c7e5bbe208d9.png)
+
 You can get all the details of this workflow [here](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Expense-Claim).
 
 ![ExpenseClaim4](https://user-images.githubusercontent.com/80381121/147062793-86be93d3-e39c-4bde-8560-5a5b265df7da.png)
