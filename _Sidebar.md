@@ -35,7 +35,7 @@
 * [How to run Project](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/How-to-run-Project)
 
 
-### [Sample Workflows](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
+### [Sample Workflows](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Customer-Account)
 * [Customer Account](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Customer-Account)
 * [Expense Claim](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Expense-Claim)
 * [Hire Employee](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Hire-Employee)
