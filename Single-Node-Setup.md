@@ -2,7 +2,7 @@ We have both **Single** and **Multi Node** Setup for this _OrderItems_ workflow.
 
 This is **Single Node** setup in which workflow is hosted using **IIS** server as shown below: 
 
-![SingleNode2](https://user-images.githubusercontent.com/80381121/147354120-cac392f6-e795-46c8-81cc-f8b744a5d16e.png)
+![SingleNode2](https://user-images.githubusercontent.com/80381121/146537129-79a0723f-061f-45f7-9212-4b12e7703c97.png)
 
 We have **OrderItems** workflow as shown below: 
 
