@@ -2,6 +2,9 @@
 * [ELSA Workflow](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki)
 * [ELSA Workflow Dashboard](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Dashboard)
 
+### [Configuration](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Configurations)
+* [JWT](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/JWT)
+
 ### [Activities](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Activities)
 * [Control Flow](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Control-Flow)
 * [Email Activity And SMTP Server Setup](https://github.com/NeoSOFT-Technologies/workflow-plugins/wiki/Email-Activity-And-SMTP-Server-Setup)
