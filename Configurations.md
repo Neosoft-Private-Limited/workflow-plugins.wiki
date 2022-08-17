@@ -1,0 +1,1 @@
+We need to provide proper configuration for our ELSA app in appsettings file (src/Server/Elsa.Server/appsettings.json)
